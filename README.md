@@ -1,4 +1,4 @@
-<img align="right" src="assets/bot.webp" width="230" alt="our combat robot wearing sunglasses" />
+<img align="right" src="assets/bot.webp" width="250" alt="our combat robot wearing sunglasses" />
 
 # veer pratap singh
 
