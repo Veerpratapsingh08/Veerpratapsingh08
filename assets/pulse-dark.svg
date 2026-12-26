@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="136" viewBox="0 0 960 136" role="img" aria-label="695 contributions · 11 repos · 4 stars">
-  <title>695 contributions · 11 repos · 4 stars</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="136" viewBox="0 0 960 136" role="img" aria-label="697 contributions · 11 repos · 4 stars">
+  <title>697 contributions · 11 repos · 4 stars</title>
   <defs>
     <linearGradient id="wash-dark" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#3fb950" stop-opacity="0.18" />
@@ -41,23 +41,23 @@
   <text x="178" y="28" fill="#8b949e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">last 14 days</text>
   <text x="556" y="28" text-anchor="end" fill="#8b949e" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">peak 31</text>
   <line x1="178" y1="104.0" x2="556" y2="104.0" stroke="#30363d" stroke-width="1" />
-  <path d="M 178.0 104.0 L 207.1 95.0 L 236.2 80.5 L 265.2 104.0 L 294.3 104.0 L 323.4 104.0 L 352.5 102.2 L 381.5 104.0 L 410.6 104.0 L 439.7 100.4 L 468.8 48.0 L 497.8 104.0 L 526.9 104.0 L 556.0 64.3 L 556.0 104.0 L 178.0 104.0 Z" fill="url(#wash-dark)" />
-  <path d="M 178.0 104.0 L 207.1 95.0 L 236.2 80.5 L 265.2 104.0 L 294.3 104.0 L 323.4 104.0 L 352.5 102.2 L 381.5 104.0 L 410.6 104.0 L 439.7 100.4 L 468.8 48.0 L 497.8 104.0 L 526.9 104.0 L 556.0 64.3" fill="none" stroke="#e6edf3" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M 178.0 104.0 L 207.1 95.0 L 236.2 80.5 L 265.2 104.0 L 294.3 104.0 L 323.4 104.0 L 352.5 102.2 L 381.5 104.0 L 410.6 104.0 L 439.7 100.4 L 468.8 48.0 L 497.8 104.0 L 526.9 104.0 L 556.0 60.6 L 556.0 104.0 L 178.0 104.0 Z" fill="url(#wash-dark)" />
+  <path d="M 178.0 104.0 L 207.1 95.0 L 236.2 80.5 L 265.2 104.0 L 294.3 104.0 L 323.4 104.0 L 352.5 102.2 L 381.5 104.0 L 410.6 104.0 L 439.7 100.4 L 468.8 48.0 L 497.8 104.0 L 526.9 104.0 L 556.0 60.6" fill="none" stroke="#e6edf3" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
   <circle cx="468.8" cy="48.0" r="3.2" fill="#3fb950" />
-  <circle cx="556.0" cy="64.3" r="3.2" fill="#0d1117" stroke="#3fb950" stroke-width="1.6" class="pulse" />
+  <circle cx="556.0" cy="60.6" r="3.2" fill="#0d1117" stroke="#3fb950" stroke-width="1.6" class="pulse" />
   <text x="178" y="122" fill="#484f58" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">-13d</text>
   <text x="556" y="122" text-anchor="end" fill="#484f58" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">today</text>
 
   <!-- Right: real 7-week frequency ticks + plain live summary -->
-  <text x="600" y="28" fill="#e6edf3" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">695 contributions · 11 repos · 4 stars</text>
+  <text x="600" y="28" fill="#e6edf3" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">697 contributions · 11 repos · 4 stars</text>
   <line x1="600" y1="104" x2="954" y2="104" stroke="#30363d" stroke-width="1" />
-  <rect x="600" y="71" width="36" height="33" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -6: 34 contributions</title></rect>
+  <rect x="600" y="72" width="36" height="32" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -6: 34 contributions</title></rect>
   <rect x="653" y="102" width="36" height="2" rx="2" fill="#30363d" fill-opacity="0.75"><title>week -5: 0 contributions</title></rect>
-  <rect x="706" y="89" width="36" height="15" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -4: 15 contributions</title></rect>
-  <rect x="759" y="88" width="36" height="16" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -3: 16 contributions</title></rect>
+  <rect x="706" y="90" width="36" height="14" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -4: 15 contributions</title></rect>
+  <rect x="759" y="89" width="36" height="15" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -3: 16 contributions</title></rect>
   <rect x="812" y="98" width="36" height="6" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -2: 5 contributions</title></rect>
-  <rect x="865" y="85" width="36" height="19" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -1: 19 contributions</title></rect>
-  <rect x="918" y="50" width="36" height="54" rx="2" fill="#3fb950" fill-opacity="0.95"><title>week -0: 55 contributions</title></rect>
+  <rect x="865" y="86" width="36" height="18" rx="2" fill="#56616e" fill-opacity="0.55"><title>week -1: 19 contributions</title></rect>
+  <rect x="918" y="50" width="36" height="54" rx="2" fill="#3fb950" fill-opacity="0.95"><title>week -0: 57 contributions</title></rect>
   <text x="600" y="122" fill="#484f58" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">w-6</text>
   <text x="954" y="122" text-anchor="end" fill="#484f58" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">2026-12-26</text>
 </svg>
