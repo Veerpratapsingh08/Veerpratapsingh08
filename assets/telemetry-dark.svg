@@ -32,9 +32,9 @@
     @keyframes peakBreath { 0%, 100% { opacity: 1; } 50% { opacity: 0.48; } }
     @media (prefers-reduced-motion: reduce) { .peak-dot { animation: none !important; } }
   </style>
-  <text x="2" y="18" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">04</text>
-  <text x="28" y="18" fill="#71717a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.02em">Live Telemetry &amp; Contribution Calendar</text>
-  <line x1="278" y1="14" x2="1032" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="2" y="18" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">TEL</text>
+  <text x="34" y="18" fill="#71717a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.02em">Live Telemetry &amp; Contribution Calendar</text>
+  <line x1="284" y1="14" x2="1032" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
   <text x="1200" y="18" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.1em">AUTO-SYNC · 6H CADENCE</text>
 
   <!-- TOP SLAB: 52-WEEK MONOCHROME DOT MATRIX -->

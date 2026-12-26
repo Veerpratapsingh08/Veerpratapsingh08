@@ -32,9 +32,9 @@
     @keyframes coreSpin { to { transform: rotate(360deg); } }
     @media (prefers-reduced-motion: reduce) { .core-ring { animation: none !important; } }
   </style>
-  <text x="2" y="18" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">03</text>
-  <text x="28" y="18" fill="#71717a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.02em">Architecture &amp; Stack Orbit</text>
-  <line x1="210" y1="14" x2="1200" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="2" y="18" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">ARC</text>
+  <text x="34" y="18" fill="#71717a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.02em">Architecture &amp; Stack Orbit</text>
+  <line x1="216" y1="14" x2="1200" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
 
   <g transform="translate(0, 38)">
     <rect x="0.6" y="0.6" width="1198.8" height="298" rx="22" fill="url(#stk-dark-slab)" stroke="url(#stk-dark-rim)" stroke-width="1.1" />

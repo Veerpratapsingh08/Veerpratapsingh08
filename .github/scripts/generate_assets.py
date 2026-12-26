@@ -1029,36 +1029,8 @@ WORK_SPECS: list[dict[str, Any]] = [
         "schematic": schematic_algoviz,
     },
     {
-        "id": "rig2real",
-        "index": "04",
-        "title": "Rig2Real",
-        "role": "TEAM LEAD  ·  AI ENGINEER",
-        "year": "2025",
-        "desc1": "Bridging ancient knowledge systems with",
-        "desc2": "data-backed modern sustainability goals.",
-        "tags": ["Next.js", "Flask", "Postgres", "Docker"],
-        "url_label": "rig2-real.vercel.app",
-        "code": "SYS // HERITAGE-AI",
-        "repo": None,
-        "schematic": schematic_rig2real,
-    },
-    {
-        "id": "bbd",
-        "index": "05",
-        "title": "BBD College Papers",
-        "role": "WEB & IOS LEAD  ·  UI / UX",
-        "year": "2024—26",
-        "desc1": "Student exam platform spanning desktop,",
-        "desc2": "iOS, and Android with Supabase backend.",
-        "tags": ["Next.js", "Supabase", "TypeScript", "iOS"],
-        "url_label": "bbdcollegepapers.in",
-        "code": "APP // CAMPUS-NET",
-        "repo": None,
-        "schematic": schematic_bbd,
-    },
-    {
         "id": "robotics",
-        "index": "06",
+        "index": "04",
         "title": "Robowars × Robocon",
         "role": "HARDWARE & LOGIC LEAD  ·  BLITZKRIEG",
         "year": "2025—26",
@@ -1223,9 +1195,9 @@ def render_telemetry(data: dict[str, Any], theme_name: str) -> str:
     @keyframes peakBreath { 0%, 100% { opacity: 1; } 50% { opacity: 0.48; } }
     @media (prefers-reduced-motion: reduce) { .peak-dot { animation: none !important; } }"""
 
-    body = f"""  <text x="2" y="18" fill="{t['ink']}" font-family="{MONO}" font-size="11" font-weight="600" letter-spacing="0.08em">04</text>
-  <text x="28" y="18" fill="{t['ink_3']}" font-family="{SANS}" font-size="12.5" font-weight="500" letter-spacing="0.02em">Live Telemetry &amp; Contribution Calendar</text>
-  <line x1="278" y1="14" x2="1032" y2="14" stroke="{t['hairline']}" stroke-width="1" />
+    body = f"""  <text x="2" y="18" fill="{t['ink']}" font-family="{MONO}" font-size="11" font-weight="600" letter-spacing="0.08em">TEL</text>
+  <text x="34" y="18" fill="{t['ink_3']}" font-family="{SANS}" font-size="12.5" font-weight="500" letter-spacing="0.02em">Live Telemetry &amp; Contribution Calendar</text>
+  <line x1="284" y1="14" x2="1032" y2="14" stroke="{t['hairline']}" stroke-width="1" />
   <text x="{w}" y="18" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.1em">AUTO-SYNC · 6H CADENCE</text>
 
   <!-- TOP SLAB: 52-WEEK MONOCHROME DOT MATRIX -->
@@ -1459,9 +1431,9 @@ def render_stack(theme_name: str) -> str:
     @keyframes coreSpin { to { transform: rotate(360deg); } }
     @media (prefers-reduced-motion: reduce) { .core-ring { animation: none !important; } }"""
 
-    body = f"""  <text x="2" y="18" fill="{t['ink']}" font-family="{MONO}" font-size="11" font-weight="600" letter-spacing="0.08em">03</text>
-  <text x="28" y="18" fill="{t['ink_3']}" font-family="{SANS}" font-size="12.5" font-weight="500" letter-spacing="0.02em">Architecture &amp; Stack Orbit</text>
-  <line x1="210" y1="14" x2="{w}" y2="14" stroke="{t['hairline']}" stroke-width="1" />
+    body = f"""  <text x="2" y="18" fill="{t['ink']}" font-family="{MONO}" font-size="11" font-weight="600" letter-spacing="0.08em">ARC</text>
+  <text x="34" y="18" fill="{t['ink_3']}" font-family="{SANS}" font-size="12.5" font-weight="500" letter-spacing="0.02em">Architecture &amp; Stack Orbit</text>
+  <line x1="216" y1="14" x2="{w}" y2="14" stroke="{t['hairline']}" stroke-width="1" />
 
   <g transform="translate(0, 38)">
     <rect x="0.6" y="0.6" width="{w - 1.2}" height="298" rx="22" fill="url(#{p}-slab)" stroke="url(#{p}-rim)" stroke-width="1.1" />
@@ -1784,24 +1756,20 @@ def main() -> None:
     repo_map = data["profile"].get("repo_map") or {}
 
     pills = [
-        ("portfolio", "Portfolio", True, 146, "arrow"),
-        ("projects", "Archive", False, 118, ""),
-        ("journal", "Journal", False, 114, ""),
-        ("guestbook", "Guestbook", False, 128, ""),
-        ("linkedin", "LinkedIn", False, 118, ""),
-        ("x", "X", False, 82, ""),
-        ("email", "Email", False, 108, "dot"),
+        ("portfolio", "Portfolio", True, 152, "arrow"),
+        ("linkedin", "LinkedIn", False, 126, ""),
+        ("x", "X", False, 88, ""),
+        ("email", "Email", False, 114, "dot"),
     ]
 
     for theme in ("dark", "light"):
         write_svg(f"hero-{theme}.svg", render_hero(data, theme))
-        write_svg(f"philosophy-{theme}.svg", render_philosophy(theme))
-        write_svg(f"section-works-{theme}.svg", render_section_header("02", "Selected Systems & Works", "CLICK ANY CARD", theme, line_x=208))
-        write_svg(f"telemetry-{theme}.svg", render_telemetry(data, theme))
-        write_svg(f"isometric-{theme}.svg", render_isometric(data, theme))
         write_svg(f"hud-{theme}.svg", render_hud(data, theme))
+        write_svg(f"section-works-{theme}.svg", render_section_header("01", "Selected Works", "04 FLAGSHIP", theme, line_x=152))
+        write_svg(f"section-elevation-{theme}.svg", render_section_header("02", "Elevation Model", "52W × 7D · AUTO-SYNC", theme, line_x=158))
+        write_svg(f"isometric-{theme}.svg", render_isometric(data, theme))
         write_svg(f"stack-{theme}.svg", render_stack(theme))
-        write_svg(f"timeline-{theme}.svg", render_timeline(theme))
+        write_svg(f"telemetry-{theme}.svg", render_telemetry(data, theme))
         write_svg(f"footer-{theme}.svg", render_footer(data, theme))
 
         for spec in WORK_SPECS:
