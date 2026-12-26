@@ -1,0 +1,554 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="03 Live Telemetry &amp; Contribution Calendar">
+  <title>03 Live Telemetry &amp; Contribution Calendar</title>
+  <defs>
+    <linearGradient id="tel-dark-slab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16161a" />
+      <stop offset="100%" stop-color="#0c0c0f" />
+    </linearGradient>
+    <linearGradient id="tel-dark-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.34)" />
+      <stop offset="38%" stop-color="rgba(255,255,255,0.06)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.02)" />
+    </linearGradient>
+    <linearGradient id="tel-dark-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#d4d4d8" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+    <radialGradient id="tel-dark-glow-tr" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.085" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tel-dark-glow-bl" cx="14%" cy="92%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.045" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="tel-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#27272a" />
+    </pattern>
+  </defs>
+  <style>
+    .peak-dot { animation: peakBreath 3.6s ease-in-out infinite; }
+    @keyframes peakBreath { 0%, 100% { opacity: 1; } 50% { opacity: 0.48; } }
+    @media (prefers-reduced-motion: reduce) { .peak-dot { animation: none !important; } }
+  </style>
+  <text x="2" y="18" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="0.08em">04</text>
+  <text x="28" y="18" fill="#71717a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.02em">Live Telemetry &amp; Contribution Calendar</text>
+  <line x1="278" y1="14" x2="1032" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="1200" y="18" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.1em">AUTO-SYNC · 6H CADENCE</text>
+
+  <!-- TOP SLAB: 52-WEEK MONOCHROME DOT MATRIX -->
+  <g transform="translate(0, 38)">
+    <rect x="0.6" y="0.6" width="1198.8" height="288" rx="22" fill="url(#tel-dark-slab)" stroke="url(#tel-dark-rim)" stroke-width="1.1" />
+    <line x1="286" y1="24" x2="286" y2="264" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+    <!-- Left KPI column -->
+    <text x="34" y="42" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.14em">YEAR CONTRIBUTIONS</text>
+    <text x="34" y="102" fill="url(#tel-dark-chrome)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.045em">683</text>
+    <text x="34" y="128" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.5">140 active days · peak 31/day</text>
+    <text x="34" y="146" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">2025-12-28 → 2026-12-26</text>
+
+    <text x="34" y="198" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.14em">12-MONTH VELOCITY</text>
+    <g transform="translate(0, -34)">
+    <rect x="34" y="250" width="16" height="44" rx="3" fill="#fafafa" fill-opacity="0.95"><title>2026-01: 109</title></rect>
+    <rect x="55" y="275" width="16" height="19" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-02: 47</title></rect>
+    <rect x="76" y="267" width="16" height="27" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-03: 67</title></rect>
+    <rect x="97" y="271" width="16" height="23" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-04: 56</title></rect>
+    <rect x="118" y="282" width="16" height="12" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-05: 30</title></rect>
+    <rect x="139" y="264" width="16" height="30" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-06: 74</title></rect>
+    <rect x="160" y="267" width="16" height="27" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-07: 67</title></rect>
+    <rect x="181" y="291" width="16" height="3" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-08: 5</title></rect>
+    <rect x="202" y="291" width="16" height="3" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-09: 2</title></rect>
+    <rect x="223" y="264" width="16" height="30" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-10: 75</title></rect>
+    <rect x="244" y="272" width="16" height="22" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-11: 54</title></rect>
+    <rect x="265" y="260" width="16" height="34" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-12: 83</title></rect>
+    </g>
+    <text x="34" y="274" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">BEST · JAN (109)</text>
+
+    <!-- Right Calendar header -->
+    <text x="318" y="42" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.12em">52-WEEK CONTRIBUTION CALENDAR</text>
+    <text x="1164" y="42" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">@Veerpratapsingh08</text>
+  </g>
+
+  <!-- Calendar content in global coordinates matching cal_x/cal_y -->
+    <text x="318.0" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">DEC</text>
+    <text x="397.0" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">FEB</text>
+    <text x="460.2" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">MAR</text>
+    <text x="539.2" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">APR</text>
+    <text x="602.4" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">MAY</text>
+    <text x="681.4" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">JUN</text>
+    <text x="744.6" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">JUL</text>
+    <text x="807.8" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">AUG</text>
+    <text x="886.8" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">SEP</text>
+    <text x="950.0" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">OCT</text>
+    <text x="1013.2" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">NOV</text>
+    <text x="1092.2" y="98" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">DEC</text>
+    <circle cx="322.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2025-12-28: 0 contributions</title></circle>
+    <circle cx="322.6" cy="134.6" r="4.6" fill="#3f3f46"><title>2025-12-29: 1 contributions</title></circle>
+    <circle cx="322.6" cy="150.6" r="4.6" fill="#71717a"><title>2025-12-30: 8 contributions</title></circle>
+    <circle cx="322.6" cy="166.6" r="4.6" fill="#3f3f46"><title>2025-12-31: 1 contributions</title></circle>
+    <circle cx="322.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-01-01: 0 contributions</title></circle>
+    <circle cx="322.6" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-01-02: 2 contributions</title></circle>
+    <circle cx="322.6" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-01-03: 2 contributions</title></circle>
+    <circle cx="338.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-01-04: 0 contributions</title></circle>
+    <circle cx="338.4" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-01-05: 2 contributions</title></circle>
+    <circle cx="338.4" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-01-06: 4 contributions</title></circle>
+    <circle cx="338.4" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-01-07: 2 contributions</title></circle>
+    <circle cx="338.4" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-01-08: 1 contributions</title></circle>
+    <circle cx="338.4" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-01-09: 1 contributions</title></circle>
+    <circle cx="338.4" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-01-10: 1 contributions</title></circle>
+    <circle cx="354.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-01-11: 0 contributions</title></circle>
+    <circle cx="354.2" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-01-12: 0 contributions</title></circle>
+    <circle cx="354.2" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-01-13: 6 contributions</title></circle>
+    <circle cx="354.2" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-01-14: 1 contributions</title></circle>
+    <circle cx="354.2" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-01-15: 2 contributions</title></circle>
+    <circle cx="354.2" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-01-16: 3 contributions</title></circle>
+    <circle cx="354.2" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-01-17: 4 contributions</title></circle>
+    <circle cx="370.0" cy="118.6" r="4.6" fill="#71717a"><title>2026-01-18: 11 contributions</title></circle>
+    <circle cx="370.0" cy="134.6" r="4.6" fill="#71717a"><title>2026-01-19: 8 contributions</title></circle>
+    <circle cx="370.0" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-01-20: 1 contributions</title></circle>
+    <circle cx="370.0" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-01-21: 1 contributions</title></circle>
+    <circle cx="370.0" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-01-22: 5 contributions</title></circle>
+    <circle cx="370.0" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-01-23: 1 contributions</title></circle>
+    <circle cx="370.0" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-01-24: 1 contributions</title></circle>
+    <circle cx="385.8" cy="118.6" r="4.6" fill="#71717a"><title>2026-01-25: 11 contributions</title></circle>
+    <circle cx="385.8" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-01-26: 1 contributions</title></circle>
+    <circle cx="385.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-01-27: 5 contributions</title></circle>
+    <circle cx="385.8" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-01-28: 1 contributions</title></circle>
+    <circle cx="385.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-01-29: 5 contributions</title></circle>
+    <circle cx="385.8" cy="198.6" r="4.6" fill="#d4d4d8"><title>2026-01-30: 18 contributions</title></circle>
+    <circle cx="385.8" cy="214.6" r="4.6" fill="#71717a"><title>2026-01-31: 9 contributions</title></circle>
+    <circle cx="401.6" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-02-01: 5 contributions</title></circle>
+    <circle cx="401.6" cy="134.6" r="4.6" fill="#71717a"><title>2026-02-02: 12 contributions</title></circle>
+    <circle cx="401.6" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-03: 0 contributions</title></circle>
+    <circle cx="401.6" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-02-04: 1 contributions</title></circle>
+    <circle cx="401.6" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-02-05: 1 contributions</title></circle>
+    <circle cx="401.6" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-02-06: 5 contributions</title></circle>
+    <circle cx="401.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-07: 0 contributions</title></circle>
+    <circle cx="417.4" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-02-08: 1 contributions</title></circle>
+    <circle cx="417.4" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-02-09: 3 contributions</title></circle>
+    <circle cx="417.4" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-02-10: 4 contributions</title></circle>
+    <circle cx="417.4" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-02-11: 3 contributions</title></circle>
+    <circle cx="417.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-12: 0 contributions</title></circle>
+    <circle cx="417.4" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-02-13: 1 contributions</title></circle>
+    <circle cx="417.4" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-02-14: 1 contributions</title></circle>
+    <circle cx="433.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-15: 0 contributions</title></circle>
+    <circle cx="433.2" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-02-16: 2 contributions</title></circle>
+    <circle cx="433.2" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-17: 0 contributions</title></circle>
+    <circle cx="433.2" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-02-18: 4 contributions</title></circle>
+    <circle cx="433.2" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-19: 0 contributions</title></circle>
+    <circle cx="433.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-20: 0 contributions</title></circle>
+    <circle cx="433.2" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-02-21: 1 contributions</title></circle>
+    <circle cx="449.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-22: 0 contributions</title></circle>
+    <circle cx="449.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-23: 0 contributions</title></circle>
+    <circle cx="449.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-24: 0 contributions</title></circle>
+    <circle cx="449.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-25: 0 contributions</title></circle>
+    <circle cx="449.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-26: 0 contributions</title></circle>
+    <circle cx="449.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-02-27: 0 contributions</title></circle>
+    <circle cx="449.0" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-02-28: 3 contributions</title></circle>
+    <circle cx="464.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-01: 0 contributions</title></circle>
+    <circle cx="464.8" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-03-02: 1 contributions</title></circle>
+    <circle cx="464.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-03-03: 4 contributions</title></circle>
+    <circle cx="464.8" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-03-04: 4 contributions</title></circle>
+    <circle cx="464.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-03-05: 4 contributions</title></circle>
+    <circle cx="464.8" cy="198.6" r="4.6" fill="#d4d4d8"><title>2026-03-06: 17 contributions</title></circle>
+    <circle cx="464.8" cy="214.6" r="4.6" fill="#71717a"><title>2026-03-07: 10 contributions</title></circle>
+    <circle cx="480.6" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-03-08: 5 contributions</title></circle>
+    <circle cx="480.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-09: 0 contributions</title></circle>
+    <circle cx="480.6" cy="150.6" r="4.6" fill="#71717a"><title>2026-03-10: 9 contributions</title></circle>
+    <circle cx="480.6" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-03-11: 2 contributions</title></circle>
+    <circle cx="480.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-12: 0 contributions</title></circle>
+    <circle cx="480.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-13: 0 contributions</title></circle>
+    <circle cx="480.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-14: 0 contributions</title></circle>
+    <circle cx="496.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-15: 0 contributions</title></circle>
+    <circle cx="496.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-16: 0 contributions</title></circle>
+    <circle cx="496.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-17: 0 contributions</title></circle>
+    <circle cx="496.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-18: 0 contributions</title></circle>
+    <circle cx="496.4" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-03-19: 2 contributions</title></circle>
+    <circle cx="496.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-20: 0 contributions</title></circle>
+    <circle cx="496.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-21: 0 contributions</title></circle>
+    <circle cx="512.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-22: 0 contributions</title></circle>
+    <circle cx="512.2" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-03-23: 2 contributions</title></circle>
+    <circle cx="512.2" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-03-24: 2 contributions</title></circle>
+    <circle cx="512.2" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-03-25: 1 contributions</title></circle>
+    <circle cx="512.2" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-03-26: 4 contributions</title></circle>
+    <circle cx="512.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-27: 0 contributions</title></circle>
+    <circle cx="512.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-28: 0 contributions</title></circle>
+    <circle cx="528.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-29: 0 contributions</title></circle>
+    <circle cx="528.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-30: 0 contributions</title></circle>
+    <circle cx="528.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-03-31: 0 contributions</title></circle>
+    <circle cx="528.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-01: 0 contributions</title></circle>
+    <circle cx="528.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-02: 0 contributions</title></circle>
+    <circle cx="528.0" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-04-03: 1 contributions</title></circle>
+    <circle cx="528.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-04: 0 contributions</title></circle>
+    <circle cx="543.8" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-04-05: 5 contributions</title></circle>
+    <circle cx="543.8" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-06: 0 contributions</title></circle>
+    <circle cx="543.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-04-07: 1 contributions</title></circle>
+    <circle cx="543.8" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-04-08: 1 contributions</title></circle>
+    <circle cx="543.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-04-09: 1 contributions</title></circle>
+    <circle cx="543.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-10: 0 contributions</title></circle>
+    <circle cx="543.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-11: 0 contributions</title></circle>
+    <circle cx="559.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-12: 0 contributions</title></circle>
+    <circle cx="559.6" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-04-13: 3 contributions</title></circle>
+    <circle cx="559.6" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-04-14: 2 contributions</title></circle>
+    <circle cx="559.6" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-04-15: 7 contributions</title></circle>
+    <circle cx="559.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-16: 0 contributions</title></circle>
+    <circle cx="559.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-17: 0 contributions</title></circle>
+    <circle cx="559.6" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-04-18: 3 contributions</title></circle>
+    <circle cx="575.4" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-04-19: 7 contributions</title></circle>
+    <circle cx="575.4" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-04-20: 3 contributions</title></circle>
+    <circle cx="575.4" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-04-21: 4 contributions</title></circle>
+    <circle cx="575.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-22: 0 contributions</title></circle>
+    <circle cx="575.4" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-04-23: 1 contributions</title></circle>
+    <circle cx="575.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-24: 0 contributions</title></circle>
+    <circle cx="575.4" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-04-25: 5 contributions</title></circle>
+    <circle cx="591.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-26: 0 contributions</title></circle>
+    <circle cx="591.2" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-04-27: 4 contributions</title></circle>
+    <circle cx="591.2" cy="150.6" r="4.6" fill="#71717a"><title>2026-04-28: 8 contributions</title></circle>
+    <circle cx="591.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-29: 0 contributions</title></circle>
+    <circle cx="591.2" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-04-30: 0 contributions</title></circle>
+    <circle cx="591.2" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-05-01: 7 contributions</title></circle>
+    <circle cx="591.2" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-05-02: 2 contributions</title></circle>
+    <circle cx="607.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-03: 0 contributions</title></circle>
+    <circle cx="607.0" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-05-04: 3 contributions</title></circle>
+    <circle cx="607.0" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-05-05: 7 contributions</title></circle>
+    <circle cx="607.0" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-05-06: 4 contributions</title></circle>
+    <circle cx="607.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-07: 0 contributions</title></circle>
+    <circle cx="607.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-08: 0 contributions</title></circle>
+    <circle cx="607.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-09: 0 contributions</title></circle>
+    <circle cx="622.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-10: 0 contributions</title></circle>
+    <circle cx="622.8" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-05-11: 1 contributions</title></circle>
+    <circle cx="622.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-05-12: 1 contributions</title></circle>
+    <circle cx="622.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-13: 0 contributions</title></circle>
+    <circle cx="622.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-05-14: 3 contributions</title></circle>
+    <circle cx="622.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-15: 0 contributions</title></circle>
+    <circle cx="622.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-16: 0 contributions</title></circle>
+    <circle cx="638.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-17: 0 contributions</title></circle>
+    <circle cx="638.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-18: 0 contributions</title></circle>
+    <circle cx="638.6" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-19: 0 contributions</title></circle>
+    <circle cx="638.6" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-20: 0 contributions</title></circle>
+    <circle cx="638.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-21: 0 contributions</title></circle>
+    <circle cx="638.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-22: 0 contributions</title></circle>
+    <circle cx="638.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-23: 0 contributions</title></circle>
+    <circle cx="654.4" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-05-24: 2 contributions</title></circle>
+    <circle cx="654.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-25: 0 contributions</title></circle>
+    <circle cx="654.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-26: 0 contributions</title></circle>
+    <circle cx="654.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-27: 0 contributions</title></circle>
+    <circle cx="654.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-28: 0 contributions</title></circle>
+    <circle cx="654.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-29: 0 contributions</title></circle>
+    <circle cx="654.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-30: 0 contributions</title></circle>
+    <circle cx="670.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-05-31: 0 contributions</title></circle>
+    <circle cx="670.2" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-01: 0 contributions</title></circle>
+    <circle cx="670.2" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-02: 0 contributions</title></circle>
+    <circle cx="670.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-03: 0 contributions</title></circle>
+    <circle cx="670.2" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-06-04: 2 contributions</title></circle>
+    <circle cx="670.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-05: 0 contributions</title></circle>
+    <circle cx="670.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-06: 0 contributions</title></circle>
+    <circle cx="686.0" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-06-07: 1 contributions</title></circle>
+    <circle cx="686.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-08: 0 contributions</title></circle>
+    <circle cx="686.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-09: 0 contributions</title></circle>
+    <circle cx="686.0" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-06-10: 4 contributions</title></circle>
+    <circle cx="686.0" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-06-11: 2 contributions</title></circle>
+    <circle cx="686.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-12: 0 contributions</title></circle>
+    <circle cx="686.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-13: 0 contributions</title></circle>
+    <circle cx="701.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-14: 0 contributions</title></circle>
+    <circle cx="701.8" cy="134.6" r="4.6" fill="#ffffff" class="peak-dot" style="animation-delay:0.00s"><title>2026-06-15: 28 contributions</title></circle>
+    <circle cx="701.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-06-16: 7 contributions</title></circle>
+    <circle cx="701.8" cy="166.6" r="4.6" fill="#71717a"><title>2026-06-17: 12 contributions</title></circle>
+    <circle cx="701.8" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-18: 0 contributions</title></circle>
+    <circle cx="701.8" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-06-19: 1 contributions</title></circle>
+    <circle cx="701.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-20: 0 contributions</title></circle>
+    <circle cx="717.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-21: 0 contributions</title></circle>
+    <circle cx="717.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-22: 0 contributions</title></circle>
+    <circle cx="717.6" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-06-23: 3 contributions</title></circle>
+    <circle cx="717.6" cy="166.6" r="4.6" fill="#71717a"><title>2026-06-24: 11 contributions</title></circle>
+    <circle cx="717.6" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-06-25: 2 contributions</title></circle>
+    <circle cx="717.6" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-06-26: 1 contributions</title></circle>
+    <circle cx="717.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-27: 0 contributions</title></circle>
+    <circle cx="733.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-28: 0 contributions</title></circle>
+    <circle cx="733.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-29: 0 contributions</title></circle>
+    <circle cx="733.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-06-30: 0 contributions</title></circle>
+    <circle cx="733.4" cy="166.6" r="4.6" fill="#71717a"><title>2026-07-01: 10 contributions</title></circle>
+    <circle cx="733.4" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-07-02: 3 contributions</title></circle>
+    <circle cx="733.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-03: 0 contributions</title></circle>
+    <circle cx="733.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-04: 0 contributions</title></circle>
+    <circle cx="749.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-05: 0 contributions</title></circle>
+    <circle cx="749.2" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-06: 0 contributions</title></circle>
+    <circle cx="749.2" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-07: 0 contributions</title></circle>
+    <circle cx="749.2" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-07-08: 4 contributions</title></circle>
+    <circle cx="749.2" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-09: 0 contributions</title></circle>
+    <circle cx="749.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-10: 0 contributions</title></circle>
+    <circle cx="749.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-11: 0 contributions</title></circle>
+    <circle cx="765.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-12: 0 contributions</title></circle>
+    <circle cx="765.0" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-07-13: 5 contributions</title></circle>
+    <circle cx="765.0" cy="150.6" r="4.6" fill="#71717a"><title>2026-07-14: 10 contributions</title></circle>
+    <circle cx="765.0" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-07-15: 1 contributions</title></circle>
+    <circle cx="765.0" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-07-16: 5 contributions</title></circle>
+    <circle cx="765.0" cy="198.6" r="4.6" fill="#3f3f46"><title>2026-07-17: 3 contributions</title></circle>
+    <circle cx="765.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-18: 0 contributions</title></circle>
+    <circle cx="780.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-19: 0 contributions</title></circle>
+    <circle cx="780.8" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-07-20: 3 contributions</title></circle>
+    <circle cx="780.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-07-21: 3 contributions</title></circle>
+    <circle cx="780.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-22: 0 contributions</title></circle>
+    <circle cx="780.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-07-23: 5 contributions</title></circle>
+    <circle cx="780.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-24: 0 contributions</title></circle>
+    <circle cx="780.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-25: 0 contributions</title></circle>
+    <circle cx="796.6" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-07-26: 3 contributions</title></circle>
+    <circle cx="796.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-27: 0 contributions</title></circle>
+    <circle cx="796.6" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-07-28: 4 contributions</title></circle>
+    <circle cx="796.6" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-29: 0 contributions</title></circle>
+    <circle cx="796.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-07-30: 0 contributions</title></circle>
+    <circle cx="796.6" cy="198.6" r="4.6" fill="#71717a"><title>2026-07-31: 8 contributions</title></circle>
+    <circle cx="796.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-01: 0 contributions</title></circle>
+    <circle cx="812.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-02: 0 contributions</title></circle>
+    <circle cx="812.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-03: 0 contributions</title></circle>
+    <circle cx="812.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-04: 0 contributions</title></circle>
+    <circle cx="812.4" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-08-05: 1 contributions</title></circle>
+    <circle cx="812.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-06: 0 contributions</title></circle>
+    <circle cx="812.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-07: 0 contributions</title></circle>
+    <circle cx="812.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-08: 0 contributions</title></circle>
+    <circle cx="828.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-09: 0 contributions</title></circle>
+    <circle cx="828.2" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-08-10: 1 contributions</title></circle>
+    <circle cx="828.2" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-11: 0 contributions</title></circle>
+    <circle cx="828.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-12: 0 contributions</title></circle>
+    <circle cx="828.2" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-08-13: 1 contributions</title></circle>
+    <circle cx="828.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-14: 0 contributions</title></circle>
+    <circle cx="828.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-15: 0 contributions</title></circle>
+    <circle cx="844.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-16: 0 contributions</title></circle>
+    <circle cx="844.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-17: 0 contributions</title></circle>
+    <circle cx="844.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-18: 0 contributions</title></circle>
+    <circle cx="844.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-19: 0 contributions</title></circle>
+    <circle cx="844.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-20: 0 contributions</title></circle>
+    <circle cx="844.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-21: 0 contributions</title></circle>
+    <circle cx="844.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-22: 0 contributions</title></circle>
+    <circle cx="859.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-23: 0 contributions</title></circle>
+    <circle cx="859.8" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-24: 0 contributions</title></circle>
+    <circle cx="859.8" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-25: 0 contributions</title></circle>
+    <circle cx="859.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-26: 0 contributions</title></circle>
+    <circle cx="859.8" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-27: 0 contributions</title></circle>
+    <circle cx="859.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-28: 0 contributions</title></circle>
+    <circle cx="859.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-29: 0 contributions</title></circle>
+    <circle cx="875.6" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-08-30: 2 contributions</title></circle>
+    <circle cx="875.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-08-31: 0 contributions</title></circle>
+    <circle cx="875.6" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-01: 0 contributions</title></circle>
+    <circle cx="875.6" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-02: 0 contributions</title></circle>
+    <circle cx="875.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-03: 0 contributions</title></circle>
+    <circle cx="875.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-04: 0 contributions</title></circle>
+    <circle cx="875.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-05: 0 contributions</title></circle>
+    <circle cx="891.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-06: 0 contributions</title></circle>
+    <circle cx="891.4" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-09-07: 2 contributions</title></circle>
+    <circle cx="891.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-08: 0 contributions</title></circle>
+    <circle cx="891.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-09: 0 contributions</title></circle>
+    <circle cx="891.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-10: 0 contributions</title></circle>
+    <circle cx="891.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-11: 0 contributions</title></circle>
+    <circle cx="891.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-12: 0 contributions</title></circle>
+    <circle cx="907.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-13: 0 contributions</title></circle>
+    <circle cx="907.2" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-14: 0 contributions</title></circle>
+    <circle cx="907.2" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-15: 0 contributions</title></circle>
+    <circle cx="907.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-16: 0 contributions</title></circle>
+    <circle cx="907.2" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-17: 0 contributions</title></circle>
+    <circle cx="907.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-18: 0 contributions</title></circle>
+    <circle cx="907.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-19: 0 contributions</title></circle>
+    <circle cx="923.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-20: 0 contributions</title></circle>
+    <circle cx="923.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-21: 0 contributions</title></circle>
+    <circle cx="923.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-22: 0 contributions</title></circle>
+    <circle cx="923.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-23: 0 contributions</title></circle>
+    <circle cx="923.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-24: 0 contributions</title></circle>
+    <circle cx="923.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-25: 0 contributions</title></circle>
+    <circle cx="923.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-26: 0 contributions</title></circle>
+    <circle cx="938.8" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-27: 0 contributions</title></circle>
+    <circle cx="938.8" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-28: 0 contributions</title></circle>
+    <circle cx="938.8" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-29: 0 contributions</title></circle>
+    <circle cx="938.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-09-30: 0 contributions</title></circle>
+    <circle cx="938.8" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-01: 0 contributions</title></circle>
+    <circle cx="938.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-02: 0 contributions</title></circle>
+    <circle cx="938.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-03: 0 contributions</title></circle>
+    <circle cx="954.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-04: 0 contributions</title></circle>
+    <circle cx="954.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-05: 0 contributions</title></circle>
+    <circle cx="954.6" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-06: 0 contributions</title></circle>
+    <circle cx="954.6" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-07: 0 contributions</title></circle>
+    <circle cx="954.6" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-10-08: 2 contributions</title></circle>
+    <circle cx="954.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-09: 0 contributions</title></circle>
+    <circle cx="954.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-10: 0 contributions</title></circle>
+    <circle cx="970.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-11: 0 contributions</title></circle>
+    <circle cx="970.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-12: 0 contributions</title></circle>
+    <circle cx="970.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-13: 0 contributions</title></circle>
+    <circle cx="970.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-14: 0 contributions</title></circle>
+    <circle cx="970.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-15: 0 contributions</title></circle>
+    <circle cx="970.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-16: 0 contributions</title></circle>
+    <circle cx="970.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-17: 0 contributions</title></circle>
+    <circle cx="986.2" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-10-18: 4 contributions</title></circle>
+    <circle cx="986.2" cy="134.6" r="4.6" fill="#d4d4d8"><title>2026-10-19: 20 contributions</title></circle>
+    <circle cx="986.2" cy="150.6" r="4.6" fill="#ffffff" class="peak-dot" style="animation-delay:1.50s"><title>2026-10-20: 28 contributions</title></circle>
+    <circle cx="986.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-21: 0 contributions</title></circle>
+    <circle cx="986.2" cy="182.6" r="4.6" fill="#71717a"><title>2026-10-22: 12 contributions</title></circle>
+    <circle cx="986.2" cy="198.6" r="4.6" fill="#71717a"><title>2026-10-23: 9 contributions</title></circle>
+    <circle cx="986.2" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-24: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-25: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-26: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-27: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-28: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-29: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-30: 0 contributions</title></circle>
+    <circle cx="1002.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-10-31: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-11-01: 3 contributions</title></circle>
+    <circle cx="1017.8" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-02: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-03: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-04: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-05: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-06: 0 contributions</title></circle>
+    <circle cx="1017.8" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-11-07: 2 contributions</title></circle>
+    <circle cx="1033.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-08: 0 contributions</title></circle>
+    <circle cx="1033.6" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-09: 0 contributions</title></circle>
+    <circle cx="1033.6" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-10: 0 contributions</title></circle>
+    <circle cx="1033.6" cy="166.6" r="4.6" fill="#3f3f46"><title>2026-11-11: 5 contributions</title></circle>
+    <circle cx="1033.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-12: 0 contributions</title></circle>
+    <circle cx="1033.6" cy="198.6" r="4.6" fill="#ffffff" class="peak-dot" style="animation-delay:2.25s"><title>2026-11-13: 29 contributions</title></circle>
+    <circle cx="1033.6" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-14: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-15: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-16: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-17: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-18: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-19: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-20: 0 contributions</title></circle>
+    <circle cx="1049.4" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-21: 0 contributions</title></circle>
+    <circle cx="1065.2" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-22: 0 contributions</title></circle>
+    <circle cx="1065.2" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-11-23: 6 contributions</title></circle>
+    <circle cx="1065.2" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-11-24: 4 contributions</title></circle>
+    <circle cx="1065.2" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-25: 0 contributions</title></circle>
+    <circle cx="1065.2" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-11-26: 3 contributions</title></circle>
+    <circle cx="1065.2" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-27: 0 contributions</title></circle>
+    <circle cx="1065.2" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-11-28: 2 contributions</title></circle>
+    <circle cx="1081.0" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-29: 0 contributions</title></circle>
+    <circle cx="1081.0" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-11-30: 0 contributions</title></circle>
+    <circle cx="1081.0" cy="150.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-01: 0 contributions</title></circle>
+    <circle cx="1081.0" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-02: 0 contributions</title></circle>
+    <circle cx="1081.0" cy="182.6" r="4.6" fill="#d4d4d8"><title>2026-12-03: 16 contributions</title></circle>
+    <circle cx="1081.0" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-04: 0 contributions</title></circle>
+    <circle cx="1081.0" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-05: 0 contributions</title></circle>
+    <circle cx="1096.8" cy="118.6" r="4.6" fill="#3f3f46"><title>2026-12-06: 2 contributions</title></circle>
+    <circle cx="1096.8" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-07: 0 contributions</title></circle>
+    <circle cx="1096.8" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-12-08: 1 contributions</title></circle>
+    <circle cx="1096.8" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-09: 0 contributions</title></circle>
+    <circle cx="1096.8" cy="182.6" r="4.6" fill="#3f3f46"><title>2026-12-10: 2 contributions</title></circle>
+    <circle cx="1096.8" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-11: 0 contributions</title></circle>
+    <circle cx="1096.8" cy="214.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-12: 0 contributions</title></circle>
+    <circle cx="1112.6" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-13: 0 contributions</title></circle>
+    <circle cx="1112.6" cy="134.6" r="4.6" fill="#3f3f46"><title>2026-12-14: 5 contributions</title></circle>
+    <circle cx="1112.6" cy="150.6" r="4.6" fill="#71717a"><title>2026-12-15: 13 contributions</title></circle>
+    <circle cx="1112.6" cy="166.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-16: 0 contributions</title></circle>
+    <circle cx="1112.6" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-17: 0 contributions</title></circle>
+    <circle cx="1112.6" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-18: 0 contributions</title></circle>
+    <circle cx="1112.6" cy="214.6" r="4.6" fill="#3f3f46"><title>2026-12-19: 1 contributions</title></circle>
+    <circle cx="1128.4" cy="118.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-20: 0 contributions</title></circle>
+    <circle cx="1128.4" cy="134.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-21: 0 contributions</title></circle>
+    <circle cx="1128.4" cy="150.6" r="4.6" fill="#3f3f46"><title>2026-12-22: 2 contributions</title></circle>
+    <circle cx="1128.4" cy="166.6" r="4.6" fill="#ffffff" class="peak-dot" style="animation-delay:0.75s"><title>2026-12-23: 31 contributions</title></circle>
+    <circle cx="1128.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-24: 0 contributions</title></circle>
+    <circle cx="1128.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-25: 0 contributions</title></circle>
+    <circle cx="1128.4" cy="214.6" r="4.6" fill="#71717a"><title>2026-12-26: 10 contributions</title></circle>
+    <text x="989.5999999999999" y="250.0" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">LESS</text>
+    <circle cx="1021.5999999999999" cy="246.5" r="4" fill="#18181b" stroke="#27272a" stroke-width="0.6" />
+    <circle cx="1036.6" cy="246.5" r="4" fill="#3f3f46" />
+    <circle cx="1051.6" cy="246.5" r="4" fill="#71717a" />
+    <circle cx="1066.6" cy="246.5" r="4" fill="#d4d4d8" />
+    <circle cx="1081.6" cy="246.5" r="4" fill="#ffffff" />
+    <text x="1097.6" y="250.0" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">MORE</text>
+  <!-- Day-of-week cadence inside bottom of top slab -->
+    <text x="318" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">M</text>
+    <rect x="330" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="330" y="283" width="58" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.90" />
+    <text x="414" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">T</text>
+    <rect x="426" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="426" y="283" width="70" height="5" rx="2.5" fill="#fafafa" fill-opacity="1.00" />
+    <text x="510" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">W</text>
+    <rect x="522" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="522" y="283" width="56" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.89" />
+    <text x="606" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">T</text>
+    <rect x="618" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="618" y="283" width="42" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.78" />
+    <text x="702" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">F</text>
+    <rect x="714" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="714" y="283" width="53" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.87" />
+    <text x="798" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">S</text>
+    <rect x="810" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="810" y="283" width="30" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.69" />
+    <text x="894" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">S</text>
+    <rect x="906" y="283" width="70" height="5" rx="2.5" fill="#222227" />
+    <rect x="906" y="283" width="31" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.69" />
+
+  <!-- BOTTOM BENTO ROW -->
+  <!-- Card A: Cadence & Streaks -->
+  <g transform="translate(0, 346)">
+    <rect x="0.6" y="0.6" width="386.8" height="210.8" rx="20" fill="url(#tel-dark-slab)" stroke="url(#tel-dark-rim)" stroke-width="1.1" />
+    <text x="26" y="34" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.12em">CADENCE &amp; STREAKS</text>
+    <line x1="26" y1="48" x2="362" y2="48" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+    <text x="26" y="84" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">CURRENT</text>
+    <text x="26" y="118" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="-0.03em">1d</text>
+
+    <line x1="184" y1="68" x2="184" y2="124" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <text x="206" y="84" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">LONGEST</text>
+    <text x="206" y="118" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="-0.03em">21d</text>
+
+    <line x1="26" y1="142" x2="362" y2="142" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <text x="26" y="168" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">STARS</text>
+    <text x="26" y="190" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="14">4</text>
+    <text x="140" y="168" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">FOLLOWERS</text>
+    <text x="140" y="190" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="14">18</text>
+    <text x="272" y="168" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">PUBLIC</text>
+    <text x="272" y="190" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="14">11 repos</text>
+  </g>
+
+  <!-- Card B: Language Mix (repo count, honest vs .ipynb JSON bloat) -->
+  <g transform="translate(406.0, 346)">
+    <rect x="0.6" y="0.6" width="386.8" height="210.8" rx="20" fill="url(#tel-dark-slab)" stroke="url(#tel-dark-rim)" stroke-width="1.1" />
+    <text x="26" y="34" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.12em">LANGUAGES · BY REPO</text>
+    <text x="362" y="34" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">PUBLIC</text>
+    <line x1="26" y1="48" x2="362" y2="48" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+      <circle cx="26" cy="80" r="3.2" fill="#fafafa" />
+      <text x="38" y="84" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11.5" font-weight="500">Jupyter Notebook</text>
+      <rect x="172" y="76" width="144" height="5" rx="2.5" fill="#222227" />
+      <rect x="172" y="76" width="79" height="5" rx="2.5" fill="#fafafa" />
+      <text x="362" y="84" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11">55%</text>
+      <circle cx="26" cy="110" r="3.2" fill="#a1a1aa" />
+      <text x="38" y="114" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11.5" font-weight="500">TypeScript</text>
+      <rect x="172" y="106" width="144" height="5" rx="2.5" fill="#222227" />
+      <rect x="172" y="106" width="38" height="5" rx="2.5" fill="#a1a1aa" />
+      <text x="362" y="114" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11">27%</text>
+      <circle cx="26" cy="140" r="3.2" fill="#71717a" />
+      <text x="38" y="144" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11.5" font-weight="500">HTML</text>
+      <rect x="172" y="136" width="144" height="5" rx="2.5" fill="#222227" />
+      <rect x="172" y="136" width="12" height="5" rx="2.5" fill="#71717a" />
+      <text x="362" y="144" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11">9%</text>
+      <circle cx="26" cy="170" r="3.2" fill="#3f3f46" />
+      <text x="38" y="174" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11.5" font-weight="500">Python</text>
+      <rect x="172" y="166" width="144" height="5" rx="2.5" fill="#222227" />
+      <rect x="172" y="166" width="12" height="5" rx="2.5" fill="#3f3f46" />
+      <text x="362" y="174" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="11">9%</text>
+  </g>
+
+  <!-- Card C: Public Signal Log -->
+  <g transform="translate(812.0, 346)">
+    <rect x="0.6" y="0.6" width="386.8" height="210.8" rx="20" fill="url(#tel-dark-slab)" stroke="url(#tel-dark-rim)" stroke-width="1.1" />
+    <text x="24" y="34" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.12em">SIGNAL LOG</text>
+    <text x="364" y="34" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">LIVE PUBLIC</text>
+    <line x1="24" y1="48" x2="364" y2="48" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+      <rect x="24" y="72" width="40" height="16" rx="4" fill="#222227" stroke="rgba(255,255,255,0.10)" stroke-width="0.7" />
+      <text x="44" y="83.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">SYNC</text>
+      <text x="74" y="84" fill="#fafafa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.4">ml_presentation  · IPYNB</text>
+      <text x="364" y="84" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">10-08</text>
+      <rect x="24" y="102" width="40" height="16" rx="4" fill="#222227" stroke="rgba(255,255,255,0.10)" stroke-width="0.7" />
+      <text x="44" y="113.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">SYNC</text>
+      <text x="74" y="114" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.4">LangChainAI  · PY</text>
+      <text x="364" y="114" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">07-31</text>
+      <rect x="24" y="132" width="40" height="16" rx="4" fill="#222227" stroke="rgba(255,255,255,0.10)" stroke-width="0.7" />
+      <text x="44" y="143.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">SYNC</text>
+      <text x="74" y="144" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.4">GitStructura  · TS</text>
+      <text x="364" y="144" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">07-28</text>
+      <rect x="24" y="162" width="40" height="16" rx="4" fill="#222227" stroke="rgba(255,255,255,0.10)" stroke-width="0.7" />
+      <text x="44" y="173.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">SYNC</text>
+      <text x="74" y="174" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.4">Placement_Predictor  · IPYNB</text>
+      <text x="364" y="174" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">07-26</text>
+  </g>
+</svg>

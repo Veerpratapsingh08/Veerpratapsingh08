@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Veer Pratap Singh — Colophon">
+  <title>Veer Pratap Singh — Colophon</title>
+  <defs>
+    <linearGradient id="ft-dark-slab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16161a" />
+      <stop offset="100%" stop-color="#0c0c0f" />
+    </linearGradient>
+    <linearGradient id="ft-dark-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.34)" />
+      <stop offset="38%" stop-color="rgba(255,255,255,0.06)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.02)" />
+    </linearGradient>
+    <linearGradient id="ft-dark-chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#d4d4d8" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+    <radialGradient id="ft-dark-glow-tr" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.085" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ft-dark-glow-bl" cx="14%" cy="92%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.045" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="ft-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#27272a" />
+    </pattern>
+  </defs>
+  <style>
+
+  </style>
+  <rect x="0.6" y="0.6" width="1198.8" height="94.8" rx="20" fill="url(#ft-dark-slab)" stroke="url(#ft-dark-rim)" stroke-width="1" />
+  <g transform="translate(34,34) scale(0.9)" fill="none" stroke="#fafafa" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 1 2 L 10.5 26 L 20 2" />
+    <path d="M 20 2 L 20 26" />
+    <path d="M 20 2 L 30 2 C 36 2 38 14 30 14 L 20 14" />
+    <path d="M 52 5.5 C 48.5 1 40 1.5 39.5 7.5 C 39 13 53 13 52.5 20.5 C 52 26.5 42.5 27.5 38.5 22.5" />
+  </g>
+  <line x1="98" y1="34" x2="98" y2="62" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+  <text x="116" y="46" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="-0.01em">Quiet intensity. Practical work.</text>
+  <text x="116" y="63" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">PRECISION  ·  LEVITY  ·  EXECUTION</text>
+  <text x="1164" y="46" text-anchor="end" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.5" letter-spacing="0.08em">VEERPRATAPSINGH.VERCEL.APP</text>
+  <text x="1164" y="63" text-anchor="end" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">@VEERPRATAPSINGH08  ·  26 DEC 2026</text>
+</svg>
