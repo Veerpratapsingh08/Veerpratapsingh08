@@ -175,7 +175,7 @@
   <summary><code>X</code> &nbsp; <b>X-Ray Mode</b> — How this profile works &amp; hidden monochrome snake</summary>
 
 - **Zero-dependency SVG engine** — `.github/scripts/generate_assets.py` (Python stdlib only) compiles every monochrome slab, schematic, HUD console, and 3D skyline directly from live GitHub data every 6 hours.
-- **Dual-theme `<picture>` embeds** — obsidian & brushed chrome in dark mode; bone paper & graphite in light mode.
+- **Dual-theme `<picture>` embeds** — GitHub-slate glass & glacier ice in dark mode; cool bone paper & deep slate-blue in light mode.
 - **Private-inclusive, zero leaks** — parses GitHub's public contributions fragment (anonymized counts only; never exposes private repo names), and weights languages by repo count so `.ipynb` JSON doesn't drown out TypeScript/Python.
 - **Send a signal** — [open an issue](https://github.com/Veerpratapsingh08/Veerpratapsingh08/issues/new?template=signal.yml) or sign the [portfolio guestbook](https://veerpratapsingh.vercel.app/guestbook).
 

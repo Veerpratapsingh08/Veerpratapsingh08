@@ -2,29 +2,29 @@
   <title>GitStructura — Turns any GitHub repo into an interactive</title>
   <defs>
     <linearGradient id="wk-gitstructura-dark-slab" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#16161a" />
-      <stop offset="100%" stop-color="#0c0c0f" />
+      <stop offset="0%" stop-color="#161d27" />
+      <stop offset="100%" stop-color="#0f141c" />
     </linearGradient>
     <linearGradient id="wk-gitstructura-dark-rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="rgba(255,255,255,0.34)" />
-      <stop offset="38%" stop-color="rgba(255,255,255,0.06)" />
-      <stop offset="100%" stop-color="rgba(255,255,255,0.02)" />
+      <stop offset="0%" stop-color="rgba(186,230,253,0.34)" />
+      <stop offset="38%" stop-color="rgba(148,163,184,0.12)" />
+      <stop offset="100%" stop-color="rgba(15,23,42,0.08)" />
     </linearGradient>
     <linearGradient id="wk-gitstructura-dark-chrome" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="52%" stop-color="#d4d4d8" />
-      <stop offset="100%" stop-color="#71717a" />
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="52%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
     <radialGradient id="wk-gitstructura-dark-glow-tr" cx="76%" cy="22%" r="58%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.085" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="wk-gitstructura-dark-glow-bl" cx="14%" cy="92%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.045" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <pattern id="wk-gitstructura-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.2" cy="1.2" r="0.9" fill="#27272a" />
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#263041" />
     </pattern>
     <clipPath id="wk-gitstructura-dark-clip"><rect x="1" y="1" width="586" height="248" rx="22" /></clipPath>
   </defs>
@@ -37,47 +37,47 @@
 
     <!-- Right technical schematic zone -->
     <g transform="translate(384, 34)">
-      <rect x="0" y="0" width="176" height="182" rx="14" fill="#121216" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+      <rect x="0" y="0" width="176" height="182" rx="14" fill="#111722" stroke="rgba(148,163,184,0.12)" stroke-width="1" />
       <g transform="translate(88, 92)">
-        <polygon points="0,-58 64,-22 0,14 -64,-22" fill="#222227" fill-opacity="0.5" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+        <polygon points="0,-58 64,-22 0,14 -64,-22" fill="#1e2736" fill-opacity="0.5" stroke="rgba(186,230,253,0.22)" stroke-width="1"/>
         <!-- Extruded treemap blocks -->
-        <polygon points="-44,-22 -8,-42 18,-27 -18,-7" fill="#fafafa" fill-opacity="0.88"/>
-        <polygon points="-44,-22 -18,-7 -18,12 -44,-3" fill="#a1a1aa" fill-opacity="0.72"/>
-        <polygon points="-18,-7 18,-27 18,-8 -18,12" fill="#71717a" fill-opacity="0.72"/>
-        <polygon points="-4,4 22,-10 48,5 22,19" fill="#a1a1aa" fill-opacity="0.65"/>
-        <polygon points="-4,4 22,19 22,30 -4,15" fill="#71717a" fill-opacity="0.55"/>
-        <polygon points="22,19 48,5 48,16 22,30" fill="#3f3f46" fill-opacity="0.75"/>
-        <polygon points="-46,10 -22,-3 0,9 -24,22" fill="#222227" stroke="rgba(255,255,255,0.18)" stroke-width="0.9"/>
-        <polygon points="-46,10 -24,22 -24,38 -46,26" fill="#71717a" fill-opacity="0.35"/>
-        <polygon points="-24,22 0,9 0,25 -24,38" fill="#3f3f46" fill-opacity="0.45"/>
-        <line x1="-64" y1="22" x2="0" y2="58" stroke="rgba(255,255,255,0.08)"/>
-        <line x1="0" y1="58" x2="64" y2="22" stroke="rgba(255,255,255,0.08)"/>
+        <polygon points="-44,-22 -8,-42 18,-27 -18,-7" fill="#7dd3fc" fill-opacity="0.92"/>
+        <polygon points="-44,-22 -18,-7 -18,12 -44,-3" fill="#38bdf8" fill-opacity="0.78"/>
+        <polygon points="-18,-7 18,-27 18,-8 -18,12" fill="#0c4a6e" fill-opacity="0.92"/>
+        <polygon points="-4,4 22,-10 48,5 22,19" fill="#9fb1c8" fill-opacity="0.65"/>
+        <polygon points="-4,4 22,19 22,30 -4,15" fill="#6b7d94" fill-opacity="0.55"/>
+        <polygon points="22,19 48,5 48,16 22,30" fill="#344256" fill-opacity="0.75"/>
+        <polygon points="-46,10 -22,-3 0,9 -24,22" fill="#1e2736" stroke="rgba(186,230,253,0.22)" stroke-width="0.9"/>
+        <polygon points="-46,10 -24,22 -24,38 -46,26" fill="#6b7d94" fill-opacity="0.35"/>
+        <polygon points="-24,22 0,9 0,25 -24,38" fill="#344256" fill-opacity="0.45"/>
+        <line x1="-64" y1="22" x2="0" y2="58" stroke="rgba(148,163,184,0.12)"/>
+        <line x1="0" y1="58" x2="64" y2="22" stroke="rgba(148,163,184,0.12)"/>
       </g>
-      <text x="12" y="169" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.12em">VIS // 2.5D-TREEMAP</text>
-      <circle cx="160" cy="166" r="2.2" fill="#71717a" opacity="0.7" />
+      <text x="12" y="169" fill="#6b7d94" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.12em">VIS // 2.5D-TREEMAP</text>
+      <circle cx="160" cy="166" r="2.2" fill="#6b7d94" opacity="0.7" />
     </g>
 
     <!-- Header -->
-    <text x="28" y="42" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.12em">02  ·  ★ 1  ·  2024</text>
-    <text x="28" y="84" fill="#fafafa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.035em">GitStructura</text>
-    <text x="28" y="106" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">CREATOR  ·  FULL-STACK</text>
+    <text x="28" y="42" fill="#6b7d94" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.12em">02  ·  ★ 1  ·  2024</text>
+    <text x="28" y="84" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="27" font-weight="500" letter-spacing="-0.035em">GitStructura</text>
+    <text x="28" y="106" fill="#6b7d94" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.08em">CREATOR  ·  FULL-STACK</text>
 
     <!-- Body description -->
-    <text x="28" y="136" fill="#a1a1aa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Turns any GitHub repo into an interactive</text>
-    <text x="28" y="156" fill="#a1a1aa" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">2.5D treemap with a live Git simulator.</text>
+    <text x="28" y="136" fill="#9fb1c8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Turns any GitHub repo into an interactive</text>
+    <text x="28" y="156" fill="#9fb1c8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">2.5D treemap with a live Git simulator.</text>
 
     <!-- Tags -->
-    <rect x="28" y="186" width="64" height="24" rx="12" fill="#222227" fill-opacity="0.65" stroke="rgba(255,255,255,0.10)" stroke-width="0.9" />
-    <text x="60.0" y="201.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">Next.js</text>
-    <rect x="99" y="186" width="84" height="24" rx="12" fill="#222227" fill-opacity="0.65" stroke="rgba(255,255,255,0.10)" stroke-width="0.9" />
-    <text x="141.0" y="201.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">TypeScript</text>
-    <rect x="190" y="186" width="52" height="24" rx="12" fill="#222227" fill-opacity="0.65" stroke="rgba(255,255,255,0.10)" stroke-width="0.9" />
-    <text x="216.0" y="201.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">React</text>
-    <rect x="249" y="186" width="39" height="24" rx="12" fill="#222227" fill-opacity="0.65" stroke="rgba(255,255,255,0.10)" stroke-width="0.9" />
-    <text x="268.5" y="201.5" text-anchor="middle" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">Git</text>
+    <rect x="28" y="186" width="64" height="24" rx="12" fill="#1e2736" fill-opacity="0.65" stroke="rgba(148,163,184,0.16)" stroke-width="0.9" />
+    <text x="60.0" y="201.5" text-anchor="middle" fill="#9fb1c8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">Next.js</text>
+    <rect x="99" y="186" width="84" height="24" rx="12" fill="#1e2736" fill-opacity="0.65" stroke="rgba(148,163,184,0.16)" stroke-width="0.9" />
+    <text x="141.0" y="201.5" text-anchor="middle" fill="#9fb1c8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">TypeScript</text>
+    <rect x="190" y="186" width="52" height="24" rx="12" fill="#1e2736" fill-opacity="0.65" stroke="rgba(148,163,184,0.16)" stroke-width="0.9" />
+    <text x="216.0" y="201.5" text-anchor="middle" fill="#9fb1c8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">React</text>
+    <rect x="249" y="186" width="39" height="24" rx="12" fill="#1e2736" fill-opacity="0.65" stroke="rgba(148,163,184,0.16)" stroke-width="0.9" />
+    <text x="268.5" y="201.5" text-anchor="middle" fill="#9fb1c8" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5" letter-spacing="0.03em">Git</text>
 
     <!-- Domain micro-caption -->
-    <text x="28" y="232" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">gitstructura.vercel.app ↗</text>
+    <text x="28" y="232" fill="#6b7d94" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9" letter-spacing="0.06em">gitstructura.vercel.app ↗</text>
   </g>
   <rect x="0.6" y="0.6" width="586.8" height="248.8" rx="22" fill="none" stroke="url(#wk-gitstructura-dark-rim)" stroke-width="1.1" />
 </svg>

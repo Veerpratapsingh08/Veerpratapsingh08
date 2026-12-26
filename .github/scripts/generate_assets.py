@@ -32,98 +32,106 @@ MONO = "'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBr
 
 THEMES: dict[str, dict[str, Any]] = {
     "dark": {
-        "canvas": "#09090b",
-        "slab_top": "#16161a",
-        "slab_bot": "#0c0c0f",
-        "slab_inner": "#121216",
-        "surface": "#18181b",
-        "surface_hi": "#222227",
-        "border": "rgba(255,255,255,0.10)",
-        "border_strong": "rgba(255,255,255,0.18)",
-        "rim_top": "rgba(255,255,255,0.34)",
-        "rim_mid": "rgba(255,255,255,0.06)",
-        "rim_bot": "rgba(255,255,255,0.02)",
-        "grid_dot": "#27272a",
-        "hairline": "rgba(255,255,255,0.08)",
-        "hairline_strong": "rgba(255,255,255,0.20)",
-        "glow": "#ffffff",
-        "glow_op": 0.085,
-        "glow_op_soft": 0.045,
-        "ink": "#fafafa",
-        "ink_2": "#a1a1aa",
-        "ink_3": "#71717a",
-        "ink_4": "#3f3f46",
-        "chrome_1": "#ffffff",
-        "chrome_2": "#d4d4d8",
-        "chrome_3": "#71717a",
-        "pill_primary_bg_1": "#ffffff",
-        "pill_primary_bg_2": "#d4d4d8",
-        "pill_primary_ink": "#09090b",
-        "pill_bg_1": "#1c1c20",
-        "pill_bg_2": "#111114",
-        "pill_ink": "#e4e4e7",
-        "tag_bg": "#0c0c0d",
-        "tag_border": "rgba(255,255,255,0.22)",
-        "dot_levels": ["#18181b", "#3f3f46", "#71717a", "#d4d4d8", "#ffffff"],
-        "dot_l0_stroke": "#27272a",
-        # Isometric column faces: (top, left, right)
+        "canvas": "#0d1117",
+        "slab_top": "#161d27",
+        "slab_bot": "#0f141c",
+        "slab_inner": "#111722",
+        "surface": "#161b22",
+        "surface_hi": "#1e2736",
+        "border": "rgba(148,163,184,0.16)",
+        "border_strong": "rgba(186,230,253,0.22)",
+        "rim_top": "rgba(186,230,253,0.34)",
+        "rim_mid": "rgba(148,163,184,0.12)",
+        "rim_bot": "rgba(15,23,42,0.08)",
+        "grid_dot": "#263041",
+        "hairline": "rgba(148,163,184,0.12)",
+        "hairline_strong": "rgba(186,230,253,0.22)",
+        "glow": "#7dd3fc",
+        "glow_op": 0.11,
+        "glow_op_soft": 0.055,
+        "accent": "#7dd3fc",
+        "accent_strong": "#38bdf8",
+        "accent_soft": "#0c4a6e",
+        "accent_tint": "rgba(56,189,248,0.14)",
+        "ink": "#f0f6fc",
+        "ink_2": "#9fb1c8",
+        "ink_3": "#6b7d94",
+        "ink_4": "#344256",
+        "chrome_1": "#f8fafc",
+        "chrome_2": "#cbd5e1",
+        "chrome_3": "#7dd3fc",
+        "pill_primary_bg_1": "#e0f2fe",
+        "pill_primary_bg_2": "#bae6fd",
+        "pill_primary_ink": "#0c1826",
+        "pill_bg_1": "#192230",
+        "pill_bg_2": "#111722",
+        "pill_ink": "#e6edf3",
+        "tag_bg": "#0f1621",
+        "tag_border": "rgba(125,211,252,0.30)",
+        "dot_levels": ["#161b22", "#0c4a6e", "#0369a1", "#38bdf8", "#bae6fd"],
+        "dot_l0_stroke": "#243041",
+        # Isometric column faces: (top, left, right) — smoked slate rising to glacier ice
         "iso_levels": [
-            ("#17171b", "#101014", "#0c0c0f"),
-            ("#32323a", "#232329", "#18181d"),
-            ("#63636e", "#46464f", "#2e2e36"),
-            ("#b4b4be", "#83838d", "#575760"),
-            ("#fafafa", "#c8c8d0", "#8e8e98"),
+            ("#17202c", "#111822", "#0d131b"),
+            ("#1e3a52", "#152b3d", "#0f202e"),
+            ("#0c628d", "#094c6e", "#073b56"),
+            ("#38bdf8", "#1d8ec4", "#126b96"),
+            ("#e0f2fe", "#7dd3fc", "#38bdf8"),
         ],
-        "iso_base_stroke": "#27272a",
-        "floor_glow": "rgba(255,255,255,0.09)",
-        "shadow_color": "#000000",
-        "shadow_op": 0.55,
+        "iso_base_stroke": "#243041",
+        "floor_glow": "rgba(56,189,248,0.09)",
+        "shadow_color": "#020617",
+        "shadow_op": 0.6,
     },
     "light": {
         "canvas": "#ffffff",
         "slab_top": "#ffffff",
-        "slab_bot": "#f4f4f5",
-        "slab_inner": "#f7f7f8",
-        "surface": "#f4f4f5",
-        "surface_hi": "#e4e4e7",
-        "border": "rgba(9,9,11,0.10)",
-        "border_strong": "rgba(9,9,11,0.18)",
-        "rim_top": "rgba(255,255,255,0.95)",
-        "rim_mid": "rgba(9,9,11,0.08)",
-        "rim_bot": "rgba(9,9,11,0.14)",
-        "grid_dot": "#e4e4e7",
-        "hairline": "rgba(9,9,11,0.08)",
-        "hairline_strong": "rgba(9,9,11,0.20)",
-        "glow": "#09090b",
-        "glow_op": 0.04,
-        "glow_op_soft": 0.025,
-        "ink": "#09090b",
-        "ink_2": "#52525b",
-        "ink_3": "#71717a",
-        "ink_4": "#d4d4d8",
-        "chrome_1": "#09090b",
-        "chrome_2": "#27272a",
-        "chrome_3": "#52525b",
-        "pill_primary_bg_1": "#18181b",
-        "pill_primary_bg_2": "#09090b",
-        "pill_primary_ink": "#fafafa",
+        "slab_bot": "#f3f6fa",
+        "slab_inner": "#f6f9fc",
+        "surface": "#f1f5f9",
+        "surface_hi": "#e2e8f0",
+        "border": "rgba(15,23,42,0.10)",
+        "border_strong": "rgba(2,132,199,0.22)",
+        "rim_top": "rgba(255,255,255,0.96)",
+        "rim_mid": "rgba(14,165,233,0.12)",
+        "rim_bot": "rgba(15,23,42,0.14)",
+        "grid_dot": "#dbe4ee",
+        "hairline": "rgba(15,23,42,0.08)",
+        "hairline_strong": "rgba(2,132,199,0.22)",
+        "glow": "#0ea5e9",
+        "glow_op": 0.06,
+        "glow_op_soft": 0.03,
+        "accent": "#0284c7",
+        "accent_strong": "#0369a1",
+        "accent_soft": "#e0f2fe",
+        "accent_tint": "rgba(2,132,199,0.10)",
+        "ink": "#0f172a",
+        "ink_2": "#475569",
+        "ink_3": "#64748b",
+        "ink_4": "#cbd5e1",
+        "chrome_1": "#0f172a",
+        "chrome_2": "#1e293b",
+        "chrome_3": "#0369a1",
+        "pill_primary_bg_1": "#0f172a",
+        "pill_primary_bg_2": "#0c4a6e",
+        "pill_primary_ink": "#f8fafc",
         "pill_bg_1": "#ffffff",
-        "pill_bg_2": "#f4f4f5",
-        "pill_ink": "#18181b",
+        "pill_bg_2": "#f1f5f9",
+        "pill_ink": "#0f172a",
         "tag_bg": "#ffffff",
-        "tag_border": "rgba(9,9,11,0.22)",
-        "dot_levels": ["#f4f4f5", "#d4d4d8", "#a1a1aa", "#52525b", "#09090b"],
-        "dot_l0_stroke": "#e4e4e7",
+        "tag_border": "rgba(2,132,199,0.28)",
+        "dot_levels": ["#f1f5f9", "#bae6fd", "#7dd3fc", "#0284c7", "#0c4a6e"],
+        "dot_l0_stroke": "#e2e8f0",
         "iso_levels": [
-            ("#ececef", "#dfdfe4", "#d2d2d8"),
-            ("#d4d4da", "#bebec6", "#a8a8b2"),
-            ("#9e9ea8", "#84848e", "#6d6d78"),
-            ("#52525b", "#3f3f46", "#2c2c32"),
-            ("#18181b", "#27272a", "#09090b"),
+            ("#eef2f6", "#e2e8f0", "#d5dde7"),
+            ("#bae6fd", "#9ed7f5", "#7fc4ea"),
+            ("#38bdf8", "#1f9dd6", "#1182b8"),
+            ("#0284c7", "#0369a1", "#075985"),
+            ("#0c4a6e", "#08334d", "#052236"),
         ],
-        "iso_base_stroke": "#d4d4d8",
-        "floor_glow": "rgba(9,9,11,0.06)",
-        "shadow_color": "#09090b",
+        "iso_base_stroke": "#cbd5e1",
+        "floor_glow": "rgba(2,132,199,0.06)",
+        "shadow_color": "#0f172a",
         "shadow_op": 0.08,
     },
 }
@@ -540,8 +548,8 @@ def pentagon_tag(x: float, y: float, label: str, t: dict[str, Any], dot: bool = 
     dot_svg = ""
     text_x = 12
     if dot:
-        dot_svg = f"""    <circle cx="16" cy="{h / 2}" r="3.2" fill="{t['ink']}" class="status-core" />
-    <circle cx="16" cy="{h / 2}" r="3.2" fill="none" stroke="{t['ink']}" stroke-width="1" class="status-ring" />"""
+        dot_svg = f"""    <circle cx="16" cy="{h / 2}" r="3.2" fill="{t['accent']}" class="status-core" />
+    <circle cx="16" cy="{h / 2}" r="3.2" fill="none" stroke="{t['accent']}" stroke-width="1" class="status-ring" />"""
         text_x = 28
     return f"""  <g transform="translate({x},{y})">
     <polygon points="{pts_outer}" fill="{t['tag_border']}" />
@@ -611,7 +619,7 @@ def render_hero(data: dict[str, Any], theme_name: str) -> str:
       <line x1="-47" y1="-27" x2="47" y2="27" stroke="{t['hairline']}" stroke-width="0.9" />
       <line x1="47" y1="-27" x2="-47" y2="27" stroke="{t['hairline']}" stroke-width="0.9" />
       <circle cx="0" cy="0" r="14" fill="{t['surface_hi']}" fill-opacity="0.9" stroke="url(#{p}-rim)" stroke-width="1.2" />
-      <circle cx="0" cy="0" r="3.2" fill="{t['ink']}" />
+      <circle cx="0" cy="0" r="3.4" fill="{t['accent']}" />
     </g>
 
     <!-- Floating brushed-chrome spheres echoing og-image.png -->
@@ -753,7 +761,7 @@ def render_pill(label: str, theme_name: str, primary: bool = False, width: int =
             f'fill="none" stroke="{ink}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />'
         )
     elif icon == "dot":
-        icon_svg = f'  <circle cx="{icon_x}" cy="20" r="3" fill="{ink}" opacity="0.85" />'
+        icon_svg = f'  <circle cx="{icon_x}" cy="20" r="3" fill="{t["accent"]}" opacity="0.95" />'
 
     body = f"""  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{h - 1.5}" rx="20" fill="url(#pg-{theme_name}-{int(primary)})" stroke="{stroke}" stroke-width="1" />
 {icon_svg}
@@ -887,11 +895,11 @@ def schematic_carbodesk(t: dict[str, Any]) -> str:
       <line x1="16" y1="68" x2="160" y2="68" stroke="{t['hairline']}" stroke-dasharray="2 4"/>
       <line x1="16" y1="106" x2="160" y2="106" stroke="{t['hairline']}" stroke-dasharray="2 4"/>
       <line x1="16" y1="140" x2="160" y2="140" stroke="{t['hairline']}"/>
-      <path d="M 16 116 L 38 106 L 54 112 L 72 86 L 90 92 L 106 64 L 122 68 L 140 40 L 160 46 L 160 140 L 16 140 Z" fill="{t['ink']}" fill-opacity="0.06"/>
-      <path d="M 16 116 L 38 106 L 54 112 L 72 86 L 90 92 L 106 64" fill="none" stroke="{t['ink']}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 16 116 L 38 106 L 54 112 L 72 86 L 90 92 L 106 64 L 122 68 L 140 40 L 160 46 L 160 140 L 16 140 Z" fill="{t['accent']}" fill-opacity="0.09"/>
+      <path d="M 16 116 L 38 106 L 54 112 L 72 86 L 90 92 L 106 64" fill="none" stroke="{t['accent']}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M 106 64 L 122 68 L 140 40 L 160 46" fill="none" stroke="{t['ink_2']}" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round"/>
-      <circle cx="106" cy="64" r="3.6" fill="{t['ink']}"/>
-      <circle cx="106" cy="64" r="7.5" fill="none" stroke="{t['ink']}" stroke-opacity="0.3"/>
+      <circle cx="106" cy="64" r="3.6" fill="{t['accent']}"/>
+      <circle cx="106" cy="64" r="7.5" fill="none" stroke="{t['accent']}" stroke-opacity="0.4"/>
       <rect x="120" y="18" width="40" height="14" rx="4" fill="{t['surface_hi']}" stroke="{t['border']}"/>
       <text x="140" y="28" text-anchor="middle" fill="{t['ink_2']}" font-family="{MONO}" font-size="7.5">LSTM</text>"""
 
@@ -900,9 +908,9 @@ def schematic_gitstructura(t: dict[str, Any]) -> str:
     return f"""      <g transform="translate(88, 92)">
         <polygon points="0,-58 64,-22 0,14 -64,-22" fill="{t['surface_hi']}" fill-opacity="0.5" stroke="{t['border_strong']}" stroke-width="1"/>
         <!-- Extruded treemap blocks -->
-        <polygon points="-44,-22 -8,-42 18,-27 -18,-7" fill="{t['ink']}" fill-opacity="0.88"/>
-        <polygon points="-44,-22 -18,-7 -18,12 -44,-3" fill="{t['ink_2']}" fill-opacity="0.72"/>
-        <polygon points="-18,-7 18,-27 18,-8 -18,12" fill="{t['ink_3']}" fill-opacity="0.72"/>
+        <polygon points="-44,-22 -8,-42 18,-27 -18,-7" fill="{t['accent']}" fill-opacity="0.92"/>
+        <polygon points="-44,-22 -18,-7 -18,12 -44,-3" fill="{t['accent_strong']}" fill-opacity="0.78"/>
+        <polygon points="-18,-7 18,-27 18,-8 -18,12" fill="{t['accent_soft']}" fill-opacity="0.92"/>
         <polygon points="-4,4 22,-10 48,5 22,19" fill="{t['ink_2']}" fill-opacity="0.65"/>
         <polygon points="-4,4 22,19 22,30 -4,15" fill="{t['ink_3']}" fill-opacity="0.55"/>
         <polygon points="22,19 48,5 48,16 22,30" fill="{t['ink_4']}" fill-opacity="0.75"/>
@@ -925,14 +933,14 @@ def schematic_algoviz(t: dict[str, Any]) -> str:
             if wall:
                 dots.append(f'<rect x="{cx - 5}" y="{cy - 5}" width="10" height="10" rx="2" fill="{t["ink_4"]}" opacity="0.7"/>')
             elif on_path:
-                dots.append(f'<circle cx="{cx}" cy="{cy}" r="2.8" fill="{t["ink"]}"/>')
+                dots.append(f'<circle cx="{cx}" cy="{cy}" r="2.8" fill="{t["accent"]}"/>')
             else:
                 dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.6" fill="{t["ink_4"]}"/>')
     return (
-        f'      <path d="M 26 124 L 26 28 L 101 28 L 101 124 L 151 124" fill="none" stroke="{t["ink"]}" stroke-width="1.6" stroke-linejoin="round" opacity="0.8"/>\n      '
+        f'      <path d="M 26 124 L 26 28 L 101 28 L 101 124 L 151 124" fill="none" stroke="{t["accent"]}" stroke-width="1.6" stroke-linejoin="round" opacity="0.85"/>\n      '
         + "\n      ".join(dots)
         + f'\n      <circle cx="26" cy="124" r="6" fill="none" stroke="{t["ink"]}" stroke-width="1.3"/>'
-        + f'\n      <circle cx="151" cy="124" r="6" fill="{t["ink"]}" fill-opacity="0.2" stroke="{t["ink"]}" stroke-width="1.3"/>'
+        + f'\n      <circle cx="151" cy="124" r="6" fill="{t["accent"]}" fill-opacity="0.22" stroke="{t["accent"]}" stroke-width="1.3"/>'
     )
 
 
@@ -977,9 +985,9 @@ def schematic_robotics(t: dict[str, Any]) -> str:
         <polygon points="-38,-22 38,-22 48,10 0,34 -48,10" fill="{t['surface_hi']}" fill-opacity="0.7" stroke="{t['ink']}" stroke-width="1.3"/>
         <rect x="-48" y="-14" width="10" height="24" rx="2.5" fill="{t['ink']}" fill-opacity="0.82"/>
         <rect x="38" y="-14" width="10" height="24" rx="2.5" fill="{t['ink']}" fill-opacity="0.82"/>
-        <polygon points="-22,-22 22,-22 14,-34 -14,-34" fill="{t['ink']}" fill-opacity="0.85"/>
+        <polygon points="-22,-22 22,-22 14,-34 -14,-34" fill="{t['accent']}" fill-opacity="0.9"/>
         <rect x="-18" y="-8" width="36" height="20" rx="3" fill="none" stroke="{t['ink_2']}" stroke-width="1" stroke-dasharray="3 2"/>
-        <circle cx="0" cy="2" r="3" fill="{t['ink']}"/>
+        <circle cx="0" cy="2" r="3.2" fill="{t['accent']}"/>
         <path d="M -52 -46 L -40 -46 M -46 -52 L -46 -40" stroke="{t['ink_3']}" stroke-width="0.9"/>
         <path d="M 40 46 L 52 46 M 46 40 L 46 52" stroke="{t['ink_3']}" stroke-width="0.9"/>
       </g>"""
@@ -1119,7 +1127,7 @@ def render_telemetry(data: dict[str, Any], theme_name: str) -> str:
     bgap = 5
     for i, item in enumerate(monthly):
         bh = max(3, int(round((item["count"] / max_mo) * 44)))
-        fill = t["ink"] if item["count"] == max_mo else t["ink_3"]
+        fill = t["accent"] if item["count"] == max_mo else t["ink_3"]
         op = "0.95" if item["count"] == max_mo else "0.45"
         vel_svgs.append(
             f'    <rect x="{bx0 + i * (bw + bgap)}" y="{by_base - bh}" width="{bw}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}">'
@@ -1152,7 +1160,7 @@ def render_telemetry(data: dict[str, Any], theme_name: str) -> str:
     for li, item in enumerate(langs[:4]):
         ly = 84 + li * 30
         bar_w = max(8, int(round(item["percent"] * 2.0)))
-        shade = [t["ink"], t["ink_2"], t["ink_3"], t["ink_4"]][li % 4]
+        shade = [t["accent"], t["ink"], t["ink_2"], t["ink_3"]][li % 4]
         lang_rows.append(
             f'      <circle cx="26" cy="{ly - 4}" r="3.2" fill="{shade}" />'
             f'\n      <text x="38" y="{ly}" fill="{t["ink"] if li == 0 else t["ink_2"]}" font-family="{MONO}" font-size="11.5" font-weight="500">{esc(item["name"])}</text>'
@@ -1362,7 +1370,7 @@ def render_isometric(data: dict[str, Any], theme_name: str) -> str:
 {chr(10).join(pillars)}
 
     <!-- Bottom architectural caption -->
-    <text x="36" y="382" fill="{t['ink_3']}" font-family="{MONO}" font-size="9" letter-spacing="0.12em">SQRT-SCALED EXTRUSION · MONOCHROME GLASS</text>
+    <text x="36" y="382" fill="{t['ink_3']}" font-family="{MONO}" font-size="9" letter-spacing="0.12em">SQRT-SCALED EXTRUSION · SLATE &amp; GLACIER GLASS</text>
     <text x="1164" y="382" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="9" letter-spacing="0.12em">{esc(m['range_start'])}  —  {esc(m['range_end'])}</text>
   </g>
 {registration_marks(18, 18, w - 36, h - 36, t['ink_3'], 7)}
@@ -1583,7 +1591,7 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
         bh = 3 if val == 0 else max(6, int(round((val / max_w) * b_max_h)))
         bx = bx0 + i * (bw + bgap)
         is_hi = val == max_w and val > 0
-        fill = t["ink"] if is_hi else (t["ink_3"] if val > 0 else t["surface_hi"])
+        fill = t["accent"] if is_hi else (t["ink_3"] if val > 0 else t["surface_hi"])
         op = "0.96" if is_hi else ("0.55" if val > 0 else "0.9")
         bars_svg.append(
             f'      <rect x="{bx:.1f}" y="{by_base - bh}" width="{bw}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}">'
@@ -1602,12 +1610,12 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
     log_svgs = []
     for i, (ts, tag, msg, caret) in enumerate(events):
         ly = 74 + i * 25.5
-        pill_fill = t["ink"] if tag == "SUCC" else t["surface_hi"]
-        pill_ink = t["canvas"] if tag == "SUCC" else t["ink_2"]
-        pill_stroke = "none" if tag == "SUCC" else t["border"]
+        pill_fill = t["accent_tint"] if tag == "SUCC" else t["surface_hi"]
+        pill_ink = t["accent"] if tag == "SUCC" else t["ink_2"]
+        pill_stroke = t["accent"] if tag == "SUCC" else t["border"]
         msg_fill = t["ink"] if tag in ("SUCC", "SYNC") else t["ink_2"]
         caret_svg = (
-            f'<rect x="{133 + len(msg) * 6.9:.1f}" y="{ly - 9.5}" width="6.5" height="12" fill="{t["ink"]}" class="hud-caret" />'
+            f'<rect x="{133 + len(msg) * 6.9:.1f}" y="{ly - 9.5}" width="6.5" height="12" fill="{t["accent"]}" class="hud-caret" />'
             if caret
             else ""
         )
@@ -1623,8 +1631,8 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
     defs = common_defs(t, p) + f"""
     <clipPath id="{p}-clip"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="24" /></clipPath>
     <linearGradient id="{p}-spark-fill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="{t['ink']}" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="{t['ink']}" stop-opacity="0" />
+      <stop offset="0%" stop-color="{t['accent']}" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="{t['accent']}" stop-opacity="0" />
     </linearGradient>"""
 
     style = """    .hud-cw { transform-origin: 0px 0px; animation: hudSpin 18s linear infinite; }
@@ -1668,8 +1676,8 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
     <line x1="0" y1="40" x2="{w}" y2="40" stroke="{t['hairline']}" stroke-width="1" />
     <text x="24" y="24" fill="{t['ink_2']}" font-family="{MONO}" font-size="10.5" font-weight="600" letter-spacing="0.12em">SYSTEM_TELEMETRY_UPLINK // NODE: VPS-CORE</text>
     <text x="1146" y="24" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="10" letter-spacing="0.12em">STATUS: NOMINAL</text>
-    <circle cx="1166" cy="20" r="3.4" fill="{t['ink']}" class="hud-pulse" />
-    <circle cx="1166" cy="20" r="3.4" fill="none" stroke="{t['ink']}" stroke-width="1" class="hud-ring" />
+    <circle cx="1166" cy="20" r="3.4" fill="{t['accent']}" class="hud-pulse" />
+    <circle cx="1166" cy="20" r="3.4" fill="none" stroke="{t['accent']}" stroke-width="1" class="hud-ring" />
 
     <!-- MODULE 01: SPATIAL AWARENESS -->
     <g transform="translate(22, 58)">
@@ -1683,9 +1691,9 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
         <line x1="0" y1="-64" x2="0" y2="64" stroke="{t['hairline']}" stroke-width="0.8" />
         <circle cx="0" cy="0" r="56" fill="none" stroke="{t['ink_3']}" stroke-width="0.9" stroke-dasharray="4 5" opacity="0.55" class="hud-cw" />
         <circle cx="0" cy="0" r="38" fill="none" stroke="{t['ink_3']}" stroke-width="0.9" opacity="0.7" class="hud-ccw" />
-        <polygon points="0,-46 40,23 -40,23" fill="none" stroke="{t['ink']}" stroke-width="1.15" opacity="0.85" class="hud-fast" />
+        <polygon points="0,-46 40,23 -40,23" fill="none" stroke="{t['accent']}" stroke-width="1.15" opacity="0.88" class="hud-fast" />
         <polygon points="0,46 -40,-23 40,-23" fill="none" stroke="{t['ink_2']}" stroke-width="0.95" opacity="0.5" class="hud-ccw" />
-        <circle cx="0" cy="0" r="3.4" fill="{t['ink']}" />
+        <circle cx="0" cy="0" r="3.4" fill="{t['accent']}" />
       </g>
 
       <text x="18" y="198" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.06em">PITCH: <tspan fill="{t['ink_2']}">+12.4°</tspan></text>
@@ -1713,9 +1721,9 @@ def render_hud(data: dict[str, Any], theme_name: str) -> str:
       <text x="280" y="54" text-anchor="end" fill="{t['ink_2']}" font-family="{MONO}" font-size="8.8">PEAK {max14}</text>
       <line x1="20" y1="{sy_base:.1f}" x2="280" y2="{sy_base:.1f}" stroke="{t['hairline']}" stroke-width="1" />
       <path d="{spark_area}" fill="url(#{p}-spark-fill)" />
-      <path d="{spark_line}" fill="none" stroke="{t['ink']}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
-      <circle cx="{peak_x:.1f}" cy="{peak_y:.1f}" r="3.2" fill="{t['ink']}" />
-      <circle cx="{end_x:.1f}" cy="{end_y:.1f}" r="3.0" fill="{t['slab_bot']}" stroke="{t['ink']}" stroke-width="1.4" class="hud-pulse" />
+      <path d="{spark_line}" fill="none" stroke="{t['accent']}" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="{peak_x:.1f}" cy="{peak_y:.1f}" r="3.2" fill="{t['accent']}" />
+      <circle cx="{end_x:.1f}" cy="{end_y:.1f}" r="3.0" fill="{t['slab_bot']}" stroke="{t['accent']}" stroke-width="1.5" class="hud-pulse" />
 
       <text x="20" y="136" fill="{t['ink_3']}" font-family="{MONO}" font-size="8.8" letter-spacing="0.1em">COMMIT_FREQ · 7W</text>
       <text x="280" y="136" text-anchor="end" fill="{t['ink_2']}" font-family="{MONO}" font-size="8.8">MAX {max_w}</text>
