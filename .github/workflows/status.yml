@@ -1,4 +1,4 @@
-name: Update Status Line
+name: Update Pulse Strip
 
 on:
   schedule:
@@ -9,14 +9,14 @@ on:
     branches:
       - main
     paths:
-      - ".github/scripts/update_status.py"
+      - ".github/scripts/update_profile.py"
       - ".github/workflows/status.yml"
 
 permissions:
   contents: write
 
 concurrency:
-  group: status-sync
+  group: pulse-sync
   cancel-in-progress: true
 
 jobs:
@@ -31,21 +31,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Update README status line
+      - name: Regenerate live pulse SVGs
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/update_status.py
+        run: python3 .github/scripts/update_profile.py
 
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet assets/; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: update status line [skip ci]"
+          git add assets/pulse-dark.svg assets/pulse-light.svg
+          git commit -m "chore: update pulse strip [skip ci]"
           git push
-
