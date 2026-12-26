@@ -44,7 +44,7 @@
 
     <!-- Left KPI column -->
     <text x="34" y="42" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.14em">YEAR CONTRIBUTIONS</text>
-    <text x="34" y="102" fill="url(#tel-dark-chrome)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.045em">683</text>
+    <text x="34" y="102" fill="url(#tel-dark-chrome)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.045em">688</text>
     <text x="34" y="128" fill="#a1a1aa" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.5">140 active days · peak 31/day</text>
     <text x="34" y="146" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">2025-12-28 → 2026-12-26</text>
 
@@ -61,7 +61,7 @@
     <rect x="202" y="291" width="16" height="3" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-09: 2</title></rect>
     <rect x="223" y="264" width="16" height="30" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-10: 75</title></rect>
     <rect x="244" y="272" width="16" height="22" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-11: 54</title></rect>
-    <rect x="265" y="260" width="16" height="34" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-12: 83</title></rect>
+    <rect x="265" y="258" width="16" height="36" rx="3" fill="#71717a" fill-opacity="0.45"><title>2026-12: 88</title></rect>
     </g>
     <text x="34" y="274" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">BEST · JAN (109)</text>
 
@@ -446,7 +446,7 @@
     <circle cx="1128.4" cy="166.6" r="4.6" fill="#ffffff" class="peak-dot" style="animation-delay:0.75s"><title>2026-12-23: 31 contributions</title></circle>
     <circle cx="1128.4" cy="182.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-24: 0 contributions</title></circle>
     <circle cx="1128.4" cy="198.6" r="4.6" fill="#18181b" stroke="#27272a" stroke-width="0.6"><title>2026-12-25: 0 contributions</title></circle>
-    <circle cx="1128.4" cy="214.6" r="4.6" fill="#71717a"><title>2026-12-26: 10 contributions</title></circle>
+    <circle cx="1128.4" cy="214.6" r="4.6" fill="#71717a"><title>2026-12-26: 15 contributions</title></circle>
     <text x="989.5999999999999" y="250.0" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">LESS</text>
     <circle cx="1021.5999999999999" cy="246.5" r="4" fill="#18181b" stroke="#27272a" stroke-width="0.6" />
     <circle cx="1036.6" cy="246.5" r="4" fill="#3f3f46" />
@@ -472,7 +472,7 @@
     <rect x="714" y="283" width="53" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.87" />
     <text x="798" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">S</text>
     <rect x="810" y="283" width="70" height="5" rx="2.5" fill="#222227" />
-    <rect x="810" y="283" width="30" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.69" />
+    <rect x="810" y="283" width="33" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.71" />
     <text x="894" y="290" fill="#71717a" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5">S</text>
     <rect x="906" y="283" width="70" height="5" rx="2.5" fill="#222227" />
     <rect x="906" y="283" width="31" height="5" rx="2.5" fill="#fafafa" fill-opacity="0.69" />
