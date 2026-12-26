@@ -44,7 +44,7 @@
 
     <!-- Left KPI column -->
     <text x="34" y="42" fill="#64748b" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.14em">YEAR CONTRIBUTIONS</text>
-    <text x="34" y="102" fill="url(#tel-light-chrome)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.045em">690</text>
+    <text x="34" y="102" fill="url(#tel-light-chrome)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="-0.045em">691</text>
     <text x="34" y="128" fill="#475569" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="10.5">140 active days · peak 31/day</text>
     <text x="34" y="146" fill="#64748b" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9.5">2025-12-28 → 2026-12-26</text>
 
@@ -61,7 +61,7 @@
     <rect x="202" y="291" width="16" height="3" rx="3" fill="#64748b" fill-opacity="0.45"><title>2026-09: 2</title></rect>
     <rect x="223" y="264" width="16" height="30" rx="3" fill="#64748b" fill-opacity="0.45"><title>2026-10: 75</title></rect>
     <rect x="244" y="272" width="16" height="22" rx="3" fill="#64748b" fill-opacity="0.45"><title>2026-11: 54</title></rect>
-    <rect x="265" y="258" width="16" height="36" rx="3" fill="#64748b" fill-opacity="0.45"><title>2026-12: 90</title></rect>
+    <rect x="265" y="257" width="16" height="37" rx="3" fill="#64748b" fill-opacity="0.45"><title>2026-12: 91</title></rect>
     </g>
     <text x="34" y="274" fill="#64748b" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="8.5" letter-spacing="0.06em">BEST · JAN (109)</text>
 
@@ -446,7 +446,7 @@
     <circle cx="1128.4" cy="166.6" r="4.6" fill="#0c4a6e" class="peak-dot" style="animation-delay:0.75s"><title>2026-12-23: 31 contributions</title></circle>
     <circle cx="1128.4" cy="182.6" r="4.6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"><title>2026-12-24: 0 contributions</title></circle>
     <circle cx="1128.4" cy="198.6" r="4.6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6"><title>2026-12-25: 0 contributions</title></circle>
-    <circle cx="1128.4" cy="214.6" r="4.6" fill="#0284c7"><title>2026-12-26: 17 contributions</title></circle>
+    <circle cx="1128.4" cy="214.6" r="4.6" fill="#0284c7"><title>2026-12-26: 18 contributions</title></circle>
     <text x="989.5999999999999" y="250.0" fill="#64748b" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'JetBrains Mono', monospace" font-size="9">LESS</text>
     <circle cx="1021.5999999999999" cy="246.5" r="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="0.6" />
     <circle cx="1036.6" cy="246.5" r="4" fill="#bae6fd" />
