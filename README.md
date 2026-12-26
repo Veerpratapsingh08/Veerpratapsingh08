@@ -1,6 +1,6 @@
 <img align="right" src="assets/bot.webp" width="250" alt="our combat robot wearing sunglasses" />
 
-# veer pratap singh
+# Veer Pratap Singh
 
 cs student building web apps, ml models, and combat robots.
 
