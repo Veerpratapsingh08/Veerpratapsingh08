@@ -1568,6 +1568,196 @@ def render_section_header(index: str, label: str, right_label: str, theme_name: 
     return svg_shell(w, h, f"{index} {label}", "", "", body)
 
 
+def render_hud(data: dict[str, Any], theme_name: str) -> str:
+    """Monochrome re-imagining of the original VPS-CORE HUD uplink console.
+
+    Keeps all three iconic modules (rotating spatial wireframe, system events log,
+    and throughput sparkline + 7-period frequency bars), upgraded to match the
+    portfolio's obsidian/chrome & bone-paper/graphite glass aesthetic and driven
+    by real live GitHub contribution data.
+    """
+    t = THEMES[theme_name]
+    w, h = 1200, 316
+    p = f"hud-{theme_name}"
+    m = data["metrics"]
+    prof = data["profile"]
+    days = data["contributions"]["days"]
+
+    # Last 14 days sparkline series (real GitHub counts)
+    last14 = [int(d.get("count", 0)) for d in days[-14:]]
+    while len(last14) < 14:
+        last14.insert(0, 0)
+    max14 = max(last14) or 1
+    sx0, sx_step = 20.0, 260.0 / 13.0
+    sy_base, sy_h = 104.0, 48.0
+    spark_pts = [
+        (sx0 + i * sx_step, sy_base - (v / max14) * sy_h) for i, v in enumerate(last14)
+    ]
+    spark_line = " ".join(f"{'M' if i == 0 else 'L'} {x:.1f} {y:.1f}" for i, (x, y) in enumerate(spark_pts))
+    spark_area = f"{spark_line} L {spark_pts[-1][0]:.1f} {sy_base:.1f} L {spark_pts[0][0]:.1f} {sy_base:.1f} Z"
+    peak_i = max(range(len(last14)), key=lambda i: last14[i])
+    peak_x, peak_y = spark_pts[peak_i]
+    end_x, end_y = spark_pts[-1]
+
+    # Last 7 weekly totals bar chart (real GitHub counts)
+    last49 = [int(d.get("count", 0)) for d in days[-49:]]
+    while len(last49) < 49:
+        last49.insert(0, 0)
+    weekly = [sum(last49[i : i + 7]) for i in range(0, 49, 7)]
+    max_w = max(weekly) or 1
+    bx0, bw, bgap, by_base, b_max_h = 20, 26, 13.0, 206, 56
+    bars_svg = []
+    for i, val in enumerate(weekly):
+        bh = 3 if val == 0 else max(6, int(round((val / max_w) * b_max_h)))
+        bx = bx0 + i * (bw + bgap)
+        is_hi = val == max_w and val > 0
+        fill = t["ink"] if is_hi else (t["ink_3"] if val > 0 else t["surface_hi"])
+        op = "0.96" if is_hi else ("0.55" if val > 0 else "0.9")
+        bars_svg.append(
+            f'      <rect x="{bx:.1f}" y="{by_base - bh}" width="{bw}" height="{bh}" rx="3" fill="{fill}" fill-opacity="{op}">'
+            f"<title>W-{6 - i}: {val} contributions</title></rect>"
+        )
+
+    # Staggered terminal event log lines (legible at frame 0 with subtle scan highlight)
+    events = [
+        ("00:01", "INFO", "Boot sequence initiated · VPS-CORE", False),
+        ("00:02", "SUCC", "Portfolio live → veerpratapsingh.vercel.app", False),
+        ("00:04", "INFO", "Calibrating ESP32 / Flysky drivers (1000Hz)", False),
+        ("00:06", "SUCC", "CarboDesk + GitStructura telemetry synced", False),
+        ("00:08", "SYNC", f"{m['total']:,} contribs · streak {m['current_streak']}d / best {m['longest_streak']}d", False),
+        ("00:10", "WAIT", "Awaiting next build input", True),
+    ]
+    log_svgs = []
+    for i, (ts, tag, msg, caret) in enumerate(events):
+        ly = 74 + i * 25.5
+        pill_fill = t["ink"] if tag == "SUCC" else t["surface_hi"]
+        pill_ink = t["canvas"] if tag == "SUCC" else t["ink_2"]
+        pill_stroke = "none" if tag == "SUCC" else t["border"]
+        msg_fill = t["ink"] if tag in ("SUCC", "SYNC") else t["ink_2"]
+        caret_svg = (
+            f'<rect x="{133 + len(msg) * 6.9:.1f}" y="{ly - 9.5}" width="6.5" height="12" fill="{t["ink"]}" class="hud-caret" />'
+            if caret
+            else ""
+        )
+        log_svgs.append(
+            f'      <g class="hud-line hl{i}">'
+            f'<text x="20" y="{ly}" fill="{t["ink_3"]}" font-family="{MONO}" font-size="10.5">[{ts}]</text>'
+            f'<rect x="74" y="{ly - 11}" width="40" height="15" rx="4" fill="{pill_fill}" stroke="{pill_stroke}" stroke-width="0.7" />'
+            f'<text x="94" y="{ly}" text-anchor="middle" fill="{pill_ink}" font-family="{MONO}" font-size="8.6" font-weight="600" letter-spacing="0.06em">{tag}</text>'
+            f'<text x="126" y="{ly}" fill="{msg_fill}" font-family="{MONO}" font-size="11.2">{esc(msg)}</text>'
+            f"{caret_svg}</g>"
+        )
+
+    defs = common_defs(t, p) + f"""
+    <clipPath id="{p}-clip"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="24" /></clipPath>
+    <linearGradient id="{p}-spark-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{t['ink']}" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="{t['ink']}" stop-opacity="0" />
+    </linearGradient>"""
+
+    style = """    .hud-cw { transform-origin: 0px 0px; animation: hudSpin 18s linear infinite; }
+    .hud-ccw { transform-origin: 0px 0px; animation: hudSpin 26s linear infinite reverse; }
+    .hud-fast { transform-origin: 0px 0px; animation: hudSpin 12s linear infinite; }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+
+    .hud-pulse { animation: hudPulse 2.4s ease-in-out infinite; }
+    .hud-ring { transform-box: fill-box; transform-origin: center; animation: hudRing 2.4s ease-out infinite; }
+    @keyframes hudPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @keyframes hudRing { 0% { transform: scale(0.7); opacity: 0.85; } 100% { transform: scale(2.8); opacity: 0; } }
+
+    .hud-caret { animation: hudBlink 1.1s steps(1) infinite; }
+    @keyframes hudBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+    .hud-line { animation: hudScan 9s ease-in-out infinite; }
+    .hl0 { animation-delay: 0s; }
+    .hl1 { animation-delay: 1.5s; }
+    .hl2 { animation-delay: 3.0s; }
+    .hl3 { animation-delay: 4.5s; }
+    .hl4 { animation-delay: 6.0s; }
+    .hl5 { animation-delay: 7.5s; }
+    @keyframes hudScan {
+      0%, 100% { opacity: 0.84; }
+      10% { opacity: 1; }
+      25% { opacity: 0.72; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hud-cw, .hud-ccw, .hud-fast, .hud-pulse, .hud-ring, .hud-caret, .hud-line { animation: none !important; }
+      .hud-line { opacity: 1; }
+    }"""
+
+    body = f"""  <g clip-path="url(#{p}-clip)">
+    <rect width="{w}" height="{h}" fill="url(#{p}-slab)" rx="24" />
+    <rect width="{w}" height="{h}" fill="url(#{p}-glow-tr)" opacity="0.55" />
+    <rect width="{w}" height="{h}" fill="url(#{p}-dots)" opacity="0.45" />
+
+    <!-- Top telemetry uplink bar -->
+    <rect x="0" y="0" width="{w}" height="40" fill="{t['surface']}" fill-opacity="0.55" />
+    <line x1="0" y1="40" x2="{w}" y2="40" stroke="{t['hairline']}" stroke-width="1" />
+    <text x="24" y="24" fill="{t['ink_2']}" font-family="{MONO}" font-size="10.5" font-weight="600" letter-spacing="0.12em">SYSTEM_TELEMETRY_UPLINK // NODE: VPS-CORE</text>
+    <text x="1146" y="24" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="10" letter-spacing="0.12em">STATUS: NOMINAL</text>
+    <circle cx="1166" cy="20" r="3.4" fill="{t['ink']}" class="hud-pulse" />
+    <circle cx="1166" cy="20" r="3.4" fill="none" stroke="{t['ink']}" stroke-width="1" class="hud-ring" />
+
+    <!-- MODULE 01: SPATIAL AWARENESS -->
+    <g transform="translate(22, 58)">
+      <rect x="0" y="0" width="300" height="236" rx="16" fill="{t['slab_inner']}" fill-opacity="0.88" stroke="{t['hairline_strong']}" stroke-width="1" />
+      <text x="18" y="26" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.12em">MODULE_01: SPATIAL_AWARENESS</text>
+      <line x1="18" y1="36" x2="282" y2="36" stroke="{t['hairline']}" stroke-width="1" />
+
+      <!-- Counter-rotating wireframe core (homage to original hud.svg) -->
+      <g transform="translate(150, 114)">
+        <line x1="-68" y1="0" x2="68" y2="0" stroke="{t['hairline']}" stroke-width="0.8" />
+        <line x1="0" y1="-64" x2="0" y2="64" stroke="{t['hairline']}" stroke-width="0.8" />
+        <circle cx="0" cy="0" r="56" fill="none" stroke="{t['ink_3']}" stroke-width="0.9" stroke-dasharray="4 5" opacity="0.55" class="hud-cw" />
+        <circle cx="0" cy="0" r="38" fill="none" stroke="{t['ink_3']}" stroke-width="0.9" opacity="0.7" class="hud-ccw" />
+        <polygon points="0,-46 40,23 -40,23" fill="none" stroke="{t['ink']}" stroke-width="1.15" opacity="0.85" class="hud-fast" />
+        <polygon points="0,46 -40,-23 40,-23" fill="none" stroke="{t['ink_2']}" stroke-width="0.95" opacity="0.5" class="hud-ccw" />
+        <circle cx="0" cy="0" r="3.4" fill="{t['ink']}" />
+      </g>
+
+      <text x="18" y="198" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.06em">PITCH: <tspan fill="{t['ink_2']}">+12.4°</tspan></text>
+      <text x="18" y="216" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.06em">YAW:   <tspan fill="{t['ink_2']}">-04.1°</tspan></text>
+      <text x="282" y="198" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.06em">ACTIVE: <tspan fill="{t['ink_2']}">{m['active_days']}d</tspan></text>
+      <text x="282" y="216" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.06em">REPOS: <tspan fill="{t['ink_2']}">{prof['public_repos']}</tspan></text>
+    </g>
+
+    <!-- MODULE 02: SYSTEM EVENTS -->
+    <g transform="translate(340, 58)">
+      <rect x="0" y="0" width="520" height="236" rx="16" fill="{t['slab_inner']}" fill-opacity="0.88" stroke="{t['hairline_strong']}" stroke-width="1" />
+      <text x="20" y="26" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.12em">MODULE_02: SYSTEM_EVENTS</text>
+      <text x="500" y="26" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="9" letter-spacing="0.08em">SYNC · {esc(data['synced_date'])}</text>
+      <line x1="20" y1="36" x2="500" y2="36" stroke="{t['hairline']}" stroke-width="1" />
+{chr(10).join(log_svgs)}
+    </g>
+
+    <!-- MODULE 03: PERFORMANCE (Live 14d Sparkline + 7w Bars) -->
+    <g transform="translate(878, 58)">
+      <rect x="0" y="0" width="300" height="236" rx="16" fill="{t['slab_inner']}" fill-opacity="0.88" stroke="{t['hairline_strong']}" stroke-width="1" />
+      <text x="20" y="26" fill="{t['ink_3']}" font-family="{MONO}" font-size="9.5" letter-spacing="0.12em">MODULE_03: PERFORMANCE</text>
+      <line x1="20" y1="36" x2="280" y2="36" stroke="{t['hairline']}" stroke-width="1" />
+
+      <text x="20" y="54" fill="{t['ink_3']}" font-family="{MONO}" font-size="8.8" letter-spacing="0.1em">THROUGHPUT · 14D</text>
+      <text x="280" y="54" text-anchor="end" fill="{t['ink_2']}" font-family="{MONO}" font-size="8.8">PEAK {max14}</text>
+      <line x1="20" y1="{sy_base:.1f}" x2="280" y2="{sy_base:.1f}" stroke="{t['hairline']}" stroke-width="1" />
+      <path d="{spark_area}" fill="url(#{p}-spark-fill)" />
+      <path d="{spark_line}" fill="none" stroke="{t['ink']}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="{peak_x:.1f}" cy="{peak_y:.1f}" r="3.2" fill="{t['ink']}" />
+      <circle cx="{end_x:.1f}" cy="{end_y:.1f}" r="3.0" fill="{t['slab_bot']}" stroke="{t['ink']}" stroke-width="1.4" class="hud-pulse" />
+
+      <text x="20" y="136" fill="{t['ink_3']}" font-family="{MONO}" font-size="8.8" letter-spacing="0.1em">COMMIT_FREQ · 7W</text>
+      <text x="280" y="136" text-anchor="end" fill="{t['ink_2']}" font-family="{MONO}" font-size="8.8">MAX {max_w}</text>
+      <line x1="20" y1="{by_base}" x2="280" y2="{by_base}" stroke="{t['hairline']}" stroke-width="1" />
+{chr(10).join(bars_svg)}
+      <text x="20" y="222" fill="{t['ink_3']}" font-family="{MONO}" font-size="8.2" letter-spacing="0.08em">W-6</text>
+      <text x="280" y="222" text-anchor="end" fill="{t['ink_3']}" font-family="{MONO}" font-size="8.2" letter-spacing="0.08em">NOW</text>
+    </g>
+  </g>
+  <rect x="0.6" y="0.6" width="{w - 1.2}" height="{h - 1.2}" rx="24" fill="none" stroke="url(#{p}-rim)" stroke-width="1.1" />"""
+
+    return svg_shell(w, h, "VPS-CORE System Telemetry Uplink Console", defs, style, body)
+
+
 def render_footer(data: dict[str, Any], theme_name: str) -> str:
     t = THEMES[theme_name]
     w, h = 1200, 96
@@ -1609,6 +1799,7 @@ def main() -> None:
         write_svg(f"section-works-{theme}.svg", render_section_header("02", "Selected Systems & Works", "CLICK ANY CARD", theme, line_x=208))
         write_svg(f"telemetry-{theme}.svg", render_telemetry(data, theme))
         write_svg(f"isometric-{theme}.svg", render_isometric(data, theme))
+        write_svg(f"hud-{theme}.svg", render_hud(data, theme))
         write_svg(f"stack-{theme}.svg", render_stack(theme))
         write_svg(f"timeline-{theme}.svg", render_timeline(theme))
         write_svg(f"footer-{theme}.svg", render_footer(data, theme))
