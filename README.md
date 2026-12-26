@@ -6,7 +6,7 @@ cs student building web apps, ml models, and combat robots.
 
 won robowars and robocon twice each (2025, 2026) with team blitzkrieg. that's the bot on the right — duct tape, flysky radio, custom c++, and a pair of sunglasses.
 
-right now i'm mostly finishing [carbodesk](https://carbo-desk.vercel.app/) (carbon credit forecasting with pytorch + fastapi) and building small tools whenever something annoys me.
+right now i'm mostly working on a hardware project (releasing soon) and building small tools whenever something annoys me.
 
 [portfolio](https://veerpratapsingh.vercel.app) · [linkedin](https://www.linkedin.com/in/veer-pratap-singh-a966bb295) · [x](https://x.com/SinghVeer69950) · [email](mailto:veerpratap3007@gmail.com)
 
