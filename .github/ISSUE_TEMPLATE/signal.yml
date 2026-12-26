@@ -1,22 +1,15 @@
-name: Send a Signal
-description: Collaborate on a system, talk robotics, or just say hello.
-title: "[SIGNAL] "
-labels: ["signal"]
+name: Say hi
+description: Build something together, talk robotics, or leave a note.
+title: "[note] "
+labels: ["note"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Quiet intensity. Practical work.
-        Leave a note below — collaboration ideas, robotics builds, open-source thoughts, or a simple hello.
-
   - type: dropdown
     id: topic
     attributes:
-      label: Topic
+      label: What's this about?
       options:
-        - Collaboration / Build together
-        - Robotics / Embedded hardware
-        - Machine Learning / Systems
+        - Build something together
+        - Robotics / hardware
         - Feedback on a project
         - Just saying hi
     validations:
@@ -26,7 +19,7 @@ body:
     id: message
     attributes:
       label: Message
-      placeholder: What are you building or thinking about?
+      placeholder: What are you working on or thinking about?
     validations:
       required: true
 
@@ -35,4 +28,3 @@ body:
     attributes:
       label: Link (optional)
       placeholder: https://...
-
